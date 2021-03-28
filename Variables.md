@@ -29,5 +29,13 @@ The values you see below are the **preset ones**.
 >   --offcanvas-toggle-color: #000;  
 > }
 
+### Extra classes for sizes
+Because the original values of the "size" variables are still handy and suitable for grid/perlines, you might want to force the use of those preset widths to the end-user. To do that there are the following extra classes *(also compatible with breakpoints)*:
+
+| mr-width100 |mr-width75|mr-width50|mr-width33|mr-width25|mr-width20|mr-width16|mr-width14|mr-width12|mr-width11|mr-width10|mr-width9 |mr-width8 |
+|:-----------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
+
+*Despite their names the decimals are kept.*
+
 ### Compatibility
 CSS variables [are not supported](https://caniuse.com/css-variables) on Internet Explorer. By default that browser will show the preset values shown above but you can use [this ponyfill](https://github.com/jhildenbiddle/css-vars-ponyfill) to make it compatible *(This ponyfill is already an included option on Mr.Dev.'s Framework GUI)*.
