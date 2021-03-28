@@ -1,6 +1,8 @@
 ## Mr.Utils
 Utility classes and functions used by Mr.Dev.'s plugins, that can also be used on different environments.
 
+This wiki is a work in progress...
+
 ***
 
 ## Features Overview
