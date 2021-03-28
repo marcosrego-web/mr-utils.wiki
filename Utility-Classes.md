@@ -43,7 +43,7 @@ Here is a list and short description of the properties that you can include on e
 |||
 | **container** | A set of properties to create a container with customizable default values for max-width and paddings. |
 | | |
-| **{0/12}perline + .mr-item** | Add the first to the parent element and the second to direct child elements, to fit a number of items per line on "flex columns" *(0 results on all one the same line)*. |
+| **{0/12}perline + .mr-item** | Add the first to the parent element and the second to direct child elements, to fit a number of items per line on "flex columns" *(0 results on all on the same line)*. |
 | **flex / block** | Sets the display type of the element. |
 | **size{1/12}** | Changes the width of an element to one of twelve specific percentages. |
 | **order{-1/12}** | Changes the visual order of the element *(the parent element must have a flex or grid display)*. |
