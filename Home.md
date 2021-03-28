@@ -22,6 +22,6 @@ This wiki is a work in progress...
 
 ### CSS & Javascript
 
-| Offcanvas |
-| ------------- |
-| A combination of CSS classes with a javascript event listener, to easily create a simple yet effective **offcanvas section** and a **hamburger button** to toggle it. The same used on Mr.Dev.'s Framework. |
+| Offcanvas | Parallax |
+| --------- | -------- |
+| A combination of CSS classes with a javascript event listener, to easily create a simple yet effective **offcanvas section** and a **hamburger button** to toggle it. The same used on Mr.Dev.'s Framework. | A CSS class that triggers a javascript function to add a parallax effect to an image. |
