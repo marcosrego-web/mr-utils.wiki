@@ -6,7 +6,7 @@ You'll find classes to show/hide elements, to align and position them, classes t
 
 ## Structure
 
-|prefix-breakpoint-property|
+|prefix-breakpoint-action|
 |:---:|
 |example: `mr-phone-hide`          |
 
@@ -33,11 +33,11 @@ Optionally include a breakpoint name on the class. Please note that you must inc
 | **landscape-** | (orientation: landscape) |
 | **portrait-**  | (orientation: portrait) |
 
-### Property
+### Action
 
-Here is a list and short description of the properties that you can include on each class. The most common ones will be described more in depth on the documentation. 
+Here is a list and short description of the actions that you can include on each class. The most common ones will be described more in depth on the documentation. 
 
-| property | description |
+| action | description |
 |:-----------------------:| :--------------------|
 |||
 | **container** | A set of properties to create a container with customizable default values for max-width and paddings. |
@@ -97,7 +97,7 @@ Here is a list and short description of the properties that you can include on e
 
 ## How to use
 
-Join prefix, breakpoint and property to form a class.
+Join prefix, breakpoint and action to form a class.
 
 Combine multiple classes to easily make powerful responsive layouts.
 
