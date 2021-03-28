@@ -4,9 +4,10 @@
 
 ## Structure
 
-| structure | example |
-| :---------:| :-------------------------:|
-|  prefix-breakpoint-property  | **mr-phone-hide**          |
+|  prefix-breakpoint-property  | 
+| :---: |
+|||
+| **mr-phone-hide**          |
 
 ### Prefix
 
@@ -14,6 +15,7 @@ All classes have a small prefix to be sure to not conflict with other toolkits:
 
 | prefix |
 |:---------:|
+||
 | **mr-** |
 
 ### Breakpoint
@@ -22,6 +24,7 @@ Optionally include a breakpoint name on the class. Please note that you must inc
 
 | default breakpoint name | suggested media query |
 |:-----------------------:| :--------------------:|
+|||
 | **phone**   | (min-width: 0px) and (max-width: 767px)    |
 | **tablet**   | (min-width: 768px) and (max-width: 959px)  |
 | **laptop**   | (min-width: 960px) and (max-width: 1199px) |
@@ -35,6 +38,7 @@ Here is a list and short description of the properties that you can include on e
 
 | property | description |
 |:-----------------------:| :--------------------|
+|||
 | **container** | A set of properties to create a container with customizable default values for max-width and paddings. |
 | | |
 | **{0/12}perline + .mr-item** | Add the first to the parent element and the second to direct child elements, to fit a number of items per line on "flex columns" *(0 results on all one the same line)*. |
@@ -67,3 +71,5 @@ Here is a list and short description of the properties that you can include on e
 | **nopaddingright** | Forces removal of right padding. |
 | **nopaddingbottom** | Forces removal of bottom padding. |
 | **nopaddingleft** | Forces removal of left padding. |
+
+... adding more.
