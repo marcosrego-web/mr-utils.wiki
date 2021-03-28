@@ -12,7 +12,7 @@ This wiki is a work in progress...
 | Utility Classes       | Variables     | Animations |
 | ------------- | ------------- | ------------- |
 | Easy CSS classes that help to implement and maintain **common layouts or make structural changes**, with possibility to target different devices with **each action** and using **custom breakpoints**. The classes names were made in a way to be easily understandable to designers and end-users.  | CSS variables that allow to **change the default value** of the classes margin, padding, sizes, transition duration, container, offcanvas colors and more.  | CSS classes for **fade, slide, scale and zoom**.  |
-|[Know more...](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes)||
+|[Know more...](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes)|[Know more...](https://github.com/marcosrego-web/mr-utils/wiki/Variables)|
 
 ### Javascript
 
