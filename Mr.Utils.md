@@ -4,15 +4,20 @@ Utility classes and functions used by Mr.Dev.'s plugins, that can also be used o
 
 ## Features Overview
 
-### Classes:
+### CSS
 
-Easy CSS classes that help to implement and maintain common layouts or make structural changes, with possibility to target different devices with each available property and using custom breakpoints. The classes names were made in a way to be easily understandable to designers and end-users.
+| Classes  | Animations |
+| ------------- | ------------- |
+| Easy CSS classes that help to implement and maintain **common layouts or make structural changes**, with possibility to target **different devices** with each available property and using **custom breakpoints**. The classes names were made in a way to be easily understandable to designers and end-users.  | CSS classes for the most common animations/transitions such as **fade, slide, scale and zoom**.  |
 
-### Animations
-CSS classes for the most common animations/transitions such as fade, slide, scale and zoom.
+### Javascript
 
-### Functions
-Vanilla Javascript functions to do the most common dynamic tasks such as getting a cookie, check if an element is in view while scrolling, make the page scroll to an element on click and more.
+| Functions |
+| ------------- |
+| Vanilla Javascript functions to do the most common dynamic tasks such as** getting a cookie, check if an element is in view while scrolling, make the page scroll to an element on click** and more. |
 
-### Offcanvas
-A combination of CSS classes with a javascript event listener, to easily create a offcanvas section and a hamburger button to toggle it.
+### CSS & Javascript
+
+| Offcanvas |
+| ------------- |
+| A combination of CSS classes with a javascript event listener, to easily create a simple yet effective **offcanvas section** and a **hamburger button** to toggle it. |
