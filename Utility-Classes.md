@@ -4,10 +4,10 @@
 
 ## Structure
 
-|  prefix-breakpoint-property  | 
-| :---: |
+|structure|  prefix-breakpoint-property  | 
+|---:| :---: |
 |||
-| **mr-phone-hide**          |
+|example| **mr-phone-hide**          |
 
 ### Prefix
 
