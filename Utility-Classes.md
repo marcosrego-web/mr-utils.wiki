@@ -82,7 +82,7 @@ Here is a list and short description of the properties that you can include on e
 |**nobullets**| Removes default bullets, paddings and margins from a list. |
 |**boxsize**| Sets the element and all child elements to a border-box box size. |
 |||
-|*overlay*| Set of properties that positions the element fixed on the screen on top of all other elements |
+|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements |
 |||
 |**relative / absolute / fixed / sticky** | Sets the position type of the element |
 |**top**| Set of properties to position an element on the top. |
@@ -90,3 +90,17 @@ Here is a list and short description of the properties that you can include on e
 |**center**| Positions an element horizontally on the center. |
 |**bottom**| Set of properties to position an element on the bottom. |
 |**baseline**| Set of properties to position an element on the baseline. |
+
+## How to use
+
+Join prefix, breakpoint and property to form a class.
+
+Combine multiple classes to easily make powerful responsive layouts.
+
+## Examples
+
+|classes                | description   |
+|:---------------------:|:--------------|
+| **mr-hide mr-phone-show** | Show element only on the phone breakpoint. |
+| **mr-desktop-6perline mr-laptop-4perline mr-laptop-3perline mr-phone-1perline** | Changes the number of child elements per line depending of the breakpoint. |
+
