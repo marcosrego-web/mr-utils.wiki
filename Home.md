@@ -10,6 +10,7 @@ Utility classes and functions used by Mr.Dev.'s plugins, that can also be used o
 | Classes  | Animations |
 | ------------- | ------------- |
 | Easy CSS classes that help to implement and maintain **common layouts or make structural changes**, with possibility to target **different devices** with each available property and using **custom breakpoints**. The classes names were made in a way to be easily understandable to designers and end-users.  | CSS classes for the most common animations/transitions such as **fade, slide, scale and zoom**.  |
+|[Know more...](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes)||
 
 ### Javascript
 
