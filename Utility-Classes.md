@@ -105,4 +105,4 @@ Combine multiple classes to easily make powerful responsive layouts.
 |:---------------------:|:--------------|
 | **mr-hide mr-phone-show** | Show element only on the phone breakpoint. |
 | **mr-desktop-6perline mr-laptop-4perline mr-tablet-3perline mr-phone-1perline** | Changes the number of child elements per line depending of the breakpoint. |
-| **mr-item mr-size10 mr-phone-size11** | Overrites the size of a specific item on a "perline" class and changes it on the phone breakpoint. |
+| **mr-item mr-size10 mr-phone-size11** | Overrides the size of a specific item on a "perline" class and changes it on the phone breakpoint. |
