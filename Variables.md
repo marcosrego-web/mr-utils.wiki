@@ -1,5 +1,5 @@
 ## Overview
-Mr.Utils preset variables allow to change the default values of the properties that are used on each utility class.
+Mr.Utils preset variables allow to change the default values for the properties that are used on each utility class.
 
 ## How to do
 Add the below code on a css loaded **before** Mr.Utils, select the ones you need and change the values to your own.  
@@ -35,6 +35,23 @@ Because the original values of the "size" variables are still handy and suitable
 |:-----------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
 
 *Despite their names the decimals are kept.*
+
+### How to change variables on breakpoints
+There are no variables for each breakpoint, instead you can **change their values dynamically** with pure CSS, adding pieces of code on the same file where you put the code above.
+
+> @media (max-width: 767px) {  
+>   :root {  
+>      --size6: 100%;  
+>   }  
+> }  
+
+* If you are using ***rem*** and you want to reduce the size of everything **proportionally** you can do something like this *(Mr.Dev.'s Framework has a GUI for this method, allowing to keep using the breakpoints defined globally)*:
+
+> @media (max-width: 767px) {  
+>   html {  
+>      font-size: 80%;  
+>   }  
+> }
 
 ### Compatibility
 CSS variables [are not supported](https://caniuse.com/css-variables) by Internet Explorer. By default that browser will use the preset values shown above but you can use [this ponyfill](https://github.com/jhildenbiddle/css-vars-ponyfill) to make it compatible *(This ponyfill is already an included option on Mr.Dev.'s Framework GUI)*.
