@@ -90,6 +90,10 @@ Here is a list and short description of the properties that you can include on e
 |**center**| Positions an element horizontally on the center. |
 |**bottom**| Set of properties to position an element on the bottom. |
 |**baseline**| Set of properties to position an element on the baseline. |
+|||
+|**alignleft**| Sets the text alignment to the left. |
+|**aligncenter**| Sets the text alignment to the center. |
+|**alignright**| Sets the text alignment to the right. |
 
 ## How to use
 
@@ -102,5 +106,5 @@ Combine multiple classes to easily make powerful responsive layouts.
 |classes                | description   |
 |:---------------------:|:--------------|
 | **mr-hide mr-phone-show** | Show element only on the phone breakpoint. |
-| **mr-desktop-6perline mr-laptop-4perline mr-laptop-3perline mr-phone-1perline** | Changes the number of child elements per line depending of the breakpoint. |
+| **mr-desktop-6perline mr-laptop-4perline mr-tablet-3perline mr-phone-1perline** | Changes the number of child elements per line depending of the breakpoint. |
 
