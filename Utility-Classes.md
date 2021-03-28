@@ -44,12 +44,12 @@ Here is a list and short description of the actions that you can include on each
 |**show**| A set of properties to show an element that was hidden. |
 |||
 | **{0/12}perline + .mr-item** | Add the first to the parent element and the second to direct child elements, to fit a number of items per line on "flex columns" *(0 results on all on the same line)*. *Note: the second class does not need a breakpoint name.* |
-| **flex / block** | Sets the display type of the element. |
-| **wrap** | Allows flex items to wrap into multiple lines. |
-| **size{1/13}** | Changes the width of an element to one of 13 values *(The default values can be changed using variables)*. |
-| **order{-1/12}** | Changes the visual order of the element *(the parent element must have a flex or grid display)*. |
+| **size{1/13}** | Changes the width of a flex item to one of 13 values *(The default values can be changed using variables)*. |
+| **order{-1/12}** | Changes the visual order of the flex item. |
 | **orderfirst** | Changes the element to first place on the visual order *(the parent element must have a flex or grid display)* |
 | **orderlast** | Changes the element to last place on the visual order *(the parent element must have a flex or grid display)* |
+| **flex / block** | Sets the display type of the element. |
+| **wrap** | Allows flex items to wrap into multiple lines. |
 | | |
 | **margin** | Adds margin to all sides with customizable default values. |
 | **margintop** | Adds margin to top with customizable default values. |
