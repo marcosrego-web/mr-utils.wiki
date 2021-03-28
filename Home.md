@@ -22,4 +22,4 @@ Utility classes and functions used by Mr.Dev.'s plugins, that can also be used o
 
 | Offcanvas |
 | ------------- |
-| A combination of CSS classes with a javascript event listener, to easily create a simple yet effective **offcanvas section** and a **hamburger button** to toggle it. |
+| A combination of CSS classes with a javascript event listener, to easily create a simple yet effective **offcanvas section** and a **hamburger button** to toggle it. The same used on Mr.Dev.'s Framework. |
