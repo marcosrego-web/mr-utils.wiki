@@ -35,11 +35,14 @@ Here is a list and short description of the properties that you can include on e
 
 | property | description |
 |:-----------------------:| :--------------------|
-| **container** | This adds all needed properties to create a container with customizable default values. |
+| **container** | A set of properties to create a container with customizable default values for max-width and paddings. |
 | | |
-| **(0/12)perline** | A property to add on a parent element, to put a set number of direct child elements on one line (0 results on all one the same line). |
-| **item** | Indicates a element better controlled by the perline class above *(classes with this property don't need a breakpoint name)*. |
-| **size(1/12)** | Changes the width of an element to one of twelve specific percentages. Can be handy with the perline class above. |
+| **{0/12}perline + .mr-item** | Add the first to the parent element and the second to direct child elements, to fit a number of items per line on "flex columns" *(0 results on all one the same line)*. |
+| **flex / block** | Sets the display type of the element. |
+| **size{1/12}** | Changes the width of an element to one of twelve specific percentages. |
+| **order{-1/12}** | Changes the visual order of the element *(the parent element must have a flex or grid display)*. |
+| **orderfirst** | Changes the element to first place on the visual order *(the parent element must have a flex or grid display)* |
+| **orderlast** | Changes the element to last place on the visual order *(the parent element must have a flex or grid display)* |
 | | |
 | **margin** | Adds margin to all sides with customizable default values. |
 | **margintop** | Adds margin to top with customizable default values. |
