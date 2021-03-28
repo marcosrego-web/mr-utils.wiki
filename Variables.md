@@ -37,4 +37,4 @@ Because the original values of the "size" variables are still handy and suitable
 *Despite their names the decimals are kept.*
 
 ### Compatibility
-CSS variables [are not supported](https://caniuse.com/css-variables) on Internet Explorer. By default that browser will show the preset values shown above but you can use [this ponyfill](https://github.com/jhildenbiddle/css-vars-ponyfill) to make it compatible *(This ponyfill is already an included option on Mr.Dev.'s Framework GUI)*.
+CSS variables [are not supported](https://caniuse.com/css-variables) by Internet Explorer. By default that browser will use the preset values shown above but you can use [this ponyfill](https://github.com/jhildenbiddle/css-vars-ponyfill) to make it compatible *(This ponyfill is already an included option on Mr.Dev.'s Framework GUI)*.
