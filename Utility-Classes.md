@@ -24,10 +24,10 @@ Optionally include a breakpoint name on the class. Please note that you must inc
 
 | default breakpoint name | suggested media query |
 |:-----------------------:| :--------------------:|
-| **phone-**   | (min-width: 0px) and (max-width: 767px)    |
+| **phone-**   | (max-width: 767px)    |
 | **tablet-**   | (min-width: 768px) and (max-width: 959px)  |
 | **laptop-**   | (min-width: 960px) and (max-width: 1199px) |
-| **desktop-**   | (min-width: 1200px) and (max-width: 100vw) |
+| **desktop-**   | (min-width: 1200px) |
 | **landscape-** | (orientation: landscape) |
 | **portrait-**  | (orientation: portrait) |
 
