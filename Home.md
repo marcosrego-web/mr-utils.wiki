@@ -9,7 +9,7 @@ Utility classes and functions used by Mr.Dev.'s plugins, that can also be used o
 
 | Utility Classes       | Variables     | Animations |
 | ------------- | ------------- | ------------- |
-| Easy CSS classes that help to implement and maintain **common layouts or make structural changes**, with possibility to target different devices with **each property** and using **custom breakpoints**. The classes names were made in a way to be easily understandable to designers and end-users.  | CSS variables allow to **change the default value on classes** such as margin, padding, transition duration, container width and offcanvas colors.  | CSS classes for the most common animations/transitions such as **fade, slide, scale and zoom**.  |
+| Easy CSS classes that help to implement and maintain **common layouts or make structural changes**, with possibility to target different devices with **each property** and using **custom breakpoints**. The classes names were made in a way to be easily understandable to designers and end-users.  | CSS variables that allow to **change the default value** of the classes margin, padding, sizes, transition duration, container, offcanvas colors and more.  | CSS classes for the most common animations/transitions such as **fade, slide, scale and zoom**.  |
 |[Know more...](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes)||
 
 ### Javascript
