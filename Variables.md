@@ -53,5 +53,5 @@ There are no variables for each breakpoint, instead you can **change their value
 >   }  
 > }
 
-### Compatibility
+### Compatibility fix
 CSS variables [are not supported](https://caniuse.com/css-variables) by Internet Explorer. By default that browser will use the preset values shown above but you can use [this ponyfill](https://github.com/jhildenbiddle/css-vars-ponyfill) to make it compatible *(This ponyfill is already an included option on Mr.Dev.'s Framework GUI)*.
