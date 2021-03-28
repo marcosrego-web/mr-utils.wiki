@@ -1,15 +1,14 @@
 ## Overview
 
-(...) All classes were made to be easy to understand and therefore easier to explain to the end-user. They are structured in a concise way with clear names for the devices/breakpoints.
+(...) All classes were made to be easy to understand and therefore easier to explain to the end-user. They are structured in a concise way with clear names for the breakpoints.
 
 You'll find classes to show/hide elements, to align and position them, classes to remove or apply margins and paddings *(with a css variable to customize their values if needed)*, classes to create flexible columns, to visually reorder the elements, to scroll or not scroll containers and more...
 
 ## Structure
 
-|structure|  prefix-breakpoint-property  | 
-|---:| :---: |
-|||
-|example| **mr-phone-hide**          |
+|prefix-breakpoint-property|
+|:---:|
+|example: `mr-phone-hide`          |
 
 ### Prefix
 
@@ -36,14 +35,17 @@ Optionally include a breakpoint name on the class. Please note that you must inc
 
 ### Property
 
-Here is a list and short description of the properties that you can include on each class. The most common ones will be described more in depth on the documentation.
+Here is a list and short description of the properties that you can include on each class. The most common ones will be described more in depth on the documentation. 
 
 | property | description |
 |:-----------------------:| :--------------------|
 |||
 | **container** | A set of properties to create a container with customizable default values for max-width and paddings. |
 | | |
-| **{0/12}perline + .mr-item** | Add the first to the parent element and the second to direct child elements, to fit a number of items per line on "flex columns" *(0 results on all on the same line)*. |
+|**hide**| A set of properties that forces an element to be hidden. |
+|**show**| A set of properties to show an element that was hidden. |
+|||
+| **{0/12}perline + .mr-item** | Add the first to the parent element and the second to direct child elements, to fit a number of items per line on "flex columns" *(0 results on all on the same line)*. *Note: the second class does not need a breakpoint name.* |
 | **flex / block** | Sets the display type of the element. |
 | **size{1/12}** | Changes the width of an element to one of twelve specific percentages. |
 | **order{-1/12}** | Changes the visual order of the element *(the parent element must have a flex or grid display)*. |
@@ -73,5 +75,18 @@ Here is a list and short description of the properties that you can include on e
 | **nopaddingright** | Forces removal of right padding. |
 | **nopaddingbottom** | Forces removal of bottom padding. |
 | **nopaddingleft** | Forces removal of left padding. |
-
-... adding more.
+| | |
+| **noscroll** | Forces overflow of an element to be hidden |
+|**scroll**| Allows overflow of an element *(It adds an overflow scrolling on iOS)* |
+|||
+|**nobullets**| Removes default bullets, paddings and margins from a list. |
+|**boxsize**| Sets the element and all child elements to a border-box box size. |
+|||
+|*overlay*| Set of properties that positions the element fixed on the screen on top of all other elements |
+|||
+|**relative / absolute / fixed / sticky** | Sets the position type of the element |
+|**top**| Set of properties to position an element on the top. |
+|**middle**| Set of properties to position an element vertically on the middle. |
+|**center**| Positions an element horizontally on the center. |
+|**bottom**| Set of properties to position an element on the bottom. |
+|**baseline**| Set of properties to position an element on the baseline. |
