@@ -22,7 +22,8 @@ The values you see below are the **preset ones**.
 >   --size9: 25%;  
 >   --size10: 33.33333333333333%;  
 >   --size11: 50%;  
->   --size12: 100%;  
+>   --size12: 75%;  
+>   --size13: 100%;  
 >   --offcanvas-background-color: #FFF;  
 >   --offcanvas-text-color: #000;  
 >   --offcanvas-toggle-color: #000;  
