@@ -14,7 +14,7 @@ Utility classes and functions used by Mr.Dev.'s plugins, that can also be used o
 
 | Functions |
 | ------------- |
-| Vanilla Javascript functions to do the most common dynamic tasks such as** getting a cookie, check if an element is in view while scrolling, make the page scroll to an element on click** and more. |
+| Vanilla Javascript functions to do the most common dynamic tasks such as **getting a cookie, check if an element is in view while scrolling, make the page scroll to an element on click** and more. |
 
 ### CSS & Javascript
 
