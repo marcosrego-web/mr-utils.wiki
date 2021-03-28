@@ -16,7 +16,6 @@ All classes have a small prefix to be sure to not conflict with other toolkits:
 
 | prefix |
 |:---------:|
-||
 | **mr-** |
 
 ### Breakpoint
@@ -25,7 +24,6 @@ Optionally include a breakpoint name on the class. Please note that you must inc
 
 | default breakpoint name | suggested media query |
 |:-----------------------:| :--------------------:|
-|||
 | **phone-**   | (min-width: 0px) and (max-width: 767px)    |
 | **tablet-**   | (min-width: 768px) and (max-width: 959px)  |
 | **laptop-**   | (min-width: 960px) and (max-width: 1199px) |
@@ -76,15 +74,15 @@ Here is a list and short description of the actions that you can include on each
 | **nopaddingbottom** | Forces removal of bottom padding. |
 | **nopaddingleft** | Forces removal of left padding. |
 | | |
-| **noscroll** | Forces overflow of an element to be hidden |
-|**scroll**| Allows overflow of an element *(It adds an overflow scrolling on iOS)* |
+| **noscroll** | Forces overflow of an element to be hidden. |
+|**scroll**| Allows overflow of an element *(It adds an overflow scrolling on iOS)*. |
 |||
 |**nobullets**| Removes default bullets, paddings and margins from a list. |
 |**boxsize**| Sets the element and all child elements to a border-box box size. |
 |||
-|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements |
+|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements. |
 |||
-|**relative / absolute / fixed / sticky** | Sets the position type of the element |
+|**relative / absolute / fixed / sticky** | Sets the position type of the element. |
 |**top**| Set of properties to position an element on the top. |
 |**middle**| Set of properties to position an element vertically on the middle. |
 |**center**| Positions an element horizontally on the center. |
