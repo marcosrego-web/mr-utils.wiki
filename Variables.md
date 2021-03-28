@@ -2,8 +2,7 @@
 Mr.Utils preset variables allow to change the default values of the properties that are used on each utility class.
 
 ## How to do
-Add the below code on a css loaded **before** Mr.Utils, select the ones you need and change the values to your own.
-
+Add the below code on a css loaded **before** Mr.Utils, select the ones you need and change the values to your own.  
 The values you see below are the **preset ones**.
 
 > :root {  
