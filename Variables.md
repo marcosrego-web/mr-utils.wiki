@@ -37,7 +37,7 @@ Because the original values of the "size" variables are still handy and suitable
 *Despite their names the decimals are kept.*
 
 ### How to change variables on breakpoints
-There are no variables for each breakpoint, instead you can **change their values dynamically** with pure CSS, adding a media query on the same file where you put the code above.
+There are no variables for each breakpoint, instead you can **change their values dynamically** using CSS media queries:
 
 > @media (max-width: 767px) {  
 >   :root {  
