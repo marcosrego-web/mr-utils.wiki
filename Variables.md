@@ -37,13 +37,27 @@ Because the original values of the "size" variables are still handy and suitable
 *Despite their names the decimals are kept.*
 
 ### How to change variables on breakpoints
-There are no variables for each breakpoint, instead you can **change their values dynamically** with pure CSS, adding pieces of code on the same file where you put the code above.
+There are no variables for each breakpoint, instead you can **change their values dynamically** with pure CSS, adding a media query on the same file where you put the code above.
 
 > @media (max-width: 767px) {  
 >   :root {  
->      --size6: 100%;  
+>   --size1: 100%;  
+>   --size2: 100%;  
+>   --size3: 100%;  
+>   --size4: 100%;  
+>   --size5: 100%;  
+>   --size6: 100%;  
+>   --size7: 100%;  
+>   --size8: 100%;  
+>   --size9: 100%;  
+>   --size10: 100%;  
+>   --size11: 100%;  
+>   --size12: 100%;   
+>   --size13: 100%;   
 >   }  
 > }  
+
+*The example above sets all "sizes" variables to 100% width on the **default** phone breakpoint.*
 
 * If you are using ***rem*** and you want to reduce the size of everything **proportionally** you can do something like this *(Mr.Dev.'s Framework has a GUI for this method, allowing to keep using the breakpoints defined globally)*:
 
