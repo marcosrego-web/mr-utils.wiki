@@ -78,10 +78,10 @@ Here is a list and short description of the actions that you can include on each
 | **noscroll** | Forces overflow of an element to be hidden. |
 |**scroll**| Allows overflow of an element *(It adds an overflow scrolling on iOS)*. |
 |||
-|**nobullets**| Removes default bullets, paddings and margins from a list. |
-|**boxsize**| Sets the element and all child elements to a border-box box size. |
+|**nobullets**| Removes default bullets, paddings and margins from a list *(This action does not have breakpoints compatibility)*. |
+|**boxsize**| Sets the element and all child elements to a border-box box size *(This action does not have breakpoints compatibility)*. |
 |||
-|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements. |
+|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements *(This action does not have breakpoints compatibility)*. |
 |||
 |**relative / absolute / fixed / sticky** | Sets the position type of the element. |
 |**top**| Set of properties to position an element on the top. |
