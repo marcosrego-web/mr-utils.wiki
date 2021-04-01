@@ -18,10 +18,10 @@ This wiki is a work in progress...
 
 | Functions |
 | ------------- |
-| Vanilla Javascript functions to do the most common dynamic tasks such as **getting a cookie, check if an element is in view, make the page scroll to an element**, **parallax effect** and more. |
+| Vanilla Javascript functions to do the most common dynamic tasks such as **getting a cookie, check if an element is in view, make the page scroll to an element**, **parallax effect**, **copy to clipboard** and more. |
 
 ### CSS & Javascript
 
-| Offcanvas | Parallax |
-| --------- | -------- |
-| A combination of CSS classes with a javascript event listener, to easily create a simple yet effective **offcanvas section** and a **hamburger button** to toggle it. The same used on Mr.Dev.'s Framework. | A CSS class that triggers a javascript function to add a parallax effect to an image. |
+| Offcanvas | Parallax | Copy |
+| --------- | -------- | ----------------- |
+| A combination of CSS classes with a javascript event listener, to easily create a simple yet effective **offcanvas section** and a **hamburger button** to toggle it. The same used on Mr.Dev.'s Framework. | A CSS class that triggers a javascript function to add a parallax effect to an image. | A CSS class that triggers a javascript function that copies the value of an input while doing a small animation.
