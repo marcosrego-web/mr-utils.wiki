@@ -2,6 +2,13 @@
 Mr.Utils preset variables allow to change the default values for the properties that are used on each utility class.
 
 ## How to do
+### Using Mr.Dev.'s Framework
+- Go to the settings of the plugin and enable *Styles Control*.
+- Go to the "Styles" tab.
+- Find the default values of Mr.Utils together with the values used by the Theme *(except for the 13 sizes)*.
+- Select the ones you need and change the values to your own.
+
+### Manual implementation
 Add the below code on a css loaded **before** Mr.Utils, select the ones you need and change the values to your own.  
 The values you see below are the **preset ones**.
 
@@ -59,7 +66,7 @@ There are no variables for each breakpoint, instead you can **change their value
 
 *The example above sets all "sizes" variables to 100% width on the **default** phone breakpoint.*
 
-* If you are using ***rem*** and you want to reduce the size of everything **proportionally** you can do something like this *(Mr.Dev.'s Framework has a GUI for this method, allowing to keep using the breakpoints defined globally)*:
+If you are using ***rem*** and you want to reduce the size of everything **proportionally** you can do something like this *(Mr.Dev.'s Framework has a GUI for this method, allowing to keep using the breakpoints defined globally)*:
 
 > @media (max-width: 767px) {  
 >   html {  
@@ -68,4 +75,4 @@ There are no variables for each breakpoint, instead you can **change their value
 > }
 
 ### Compatibility fix
-By default CSS variables [are not supported](https://caniuse.com/css-variables) by Internet Explorer. That browser uses the preset values shown above but you can use [this ponyfill](https://github.com/jhildenbiddle/css-vars-ponyfill) to make it fully compatible *(This ponyfill is already an included option on Mr.Dev.'s Framework)*.
+By default CSS variables [are not supported](https://caniuse.com/css-variables) by Internet Explorer. That browser uses the preset values shown above but you can use [this ponyfill](https://github.com/jhildenbiddle/css-vars-ponyfill), to make it fully compatible *(This ponyfill is already an included option on Mr.Dev.'s Framework)*.
