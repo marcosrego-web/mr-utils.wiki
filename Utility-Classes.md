@@ -78,12 +78,6 @@ Here is a list and short description of the actions that you can include on each
 | **noscroll** | Forces overflow of an element to be hidden. |
 |**scroll**| Allows overflow of an element *(It adds an overflow scrolling on iOS)*. |
 |||
-|**unset**| Inherits all styles of the element. *(This action does not have breakpoints compatibility)*. |
-|**nobullets**| Removes default bullets, paddings and margins from a list *(This action does not have breakpoints compatibility)*. |
-|**boxsize**| Sets the element and all child elements to a border-box box size *(This action does not have breakpoints compatibility)*. |
-|||
-|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements *(This action does not have breakpoints compatibility)*. |
-|||
 |**relative / absolute / fixed / sticky** | Sets the position type of the element. |
 |**top**| Set of properties to position an element on the top. |
 |**middle**| Set of properties to position an element vertically on the middle. |
@@ -94,6 +88,12 @@ Here is a list and short description of the actions that you can include on each
 |**alignleft**| Sets the text alignment to the left. |
 |**aligncenter**| Sets the text alignment to the center. |
 |**alignright**| Sets the text alignment to the right. |
+|||
+|**unset**| Inherits all styles of the element. *(This action does not have breakpoints compatibility)*. |
+|**nobullets**| Removes default bullets, paddings and margins from a list *(This action does not have breakpoints compatibility)*. |
+|**boxsize**| Sets the element and all child elements to a border-box box size *(This action does not have breakpoints compatibility)*. |
+|||
+|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements *(This action does not have breakpoints compatibility)*. |
 
 ## How to use
 
