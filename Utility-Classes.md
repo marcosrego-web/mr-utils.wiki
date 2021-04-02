@@ -47,7 +47,7 @@ Here is a list and short description of the actions that you can include on each
 | **size{1/13}** | Changes the width of a flex item to one of 13 values *(The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*.|
 | **order{-1/12}** | Changes the visual order of the flex item. |
 | **orderfirst** | Changes the flex item to first place on the visual order |
-| **orderlast** | Changes the flex item to last place on the visual order *(the parent element must have a flex or grid display)* |
+| **orderlast** | Changes the flex item to last place on the visual order |
 | **flex / block** | Sets the display type of the element. |
 | **wrap** | Allows flex items to wrap into multiple lines. |
 | | |
