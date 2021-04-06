@@ -1,11 +1,11 @@
 ## Overview
-Mr.Utils preset variables allow to change the default values for the properties that are used on each utility class.
+Mr.Utils preset variables allow to change the values of the properties that are used on each [utility class](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes).
 
 ## How to do
 ### Using Mr.Dev.'s Framework
 - Go to the settings of the plugin and enable *Styles Control*.
 - Go to the "Styles" tab.
-- Find the default values of Mr.Utils together with the values used by the Theme *(except for the 13 sizes)*.
+- Find the default values of Mr.Utils *(except for the 13 sizes)*.
 - Select the ones you need and change the values to your own.
 
 ### Manual implementation
@@ -36,7 +36,7 @@ The values you see below are the **preset ones**.
 > }
 
 ### Extra classes for sizes
-Because the original values of the "size" variables are still handy and suitable for columns/perlines, you might want to force the use of those preset widths. The following extra classes exist for that reason *(also compatible with breakpoints)*:
+Because the original values of the "size" variables are still handy and suitable for columns/perlines, you might want to force the use of those original values. The following extra classes exist for that reason *(also compatible with breakpoints)*:
 
 | mr-width100 |mr-width75|mr-width50|mr-width33|mr-width25|mr-width20|mr-width16|mr-width14|mr-width12|mr-width11|mr-width10|mr-width9 |mr-width8 |
 |:-----------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
