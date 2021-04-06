@@ -5,7 +5,7 @@ Mr.Utils preset variables allow to change the values of the properties that are 
 ### Using Mr.Dev.'s Framework
 - Go to the settings of the plugin and enable *Styles Control*.
 - Go to the "Styles" tab.
-- Find the default values of Mr.Utils *(except for the 13 sizes)*.
+- Find the variables of Mr.Utils *(except for the 13 sizes, that you can add if you wish)*.
 - Select the ones you need and change the values to your own.
 
 ### Manual implementation
@@ -35,7 +35,7 @@ The values you see below are the **preset ones**.
 >   --offcanvas-toggle-color: #000;  
 > }
 
-### Extra classes for sizes
+## Extra classes for sizes
 Because the original values of the "size" variables are still handy and suitable for columns/perlines, you might want to force the use of those original values. The following extra classes exist for that reason *(also compatible with breakpoints)*:
 
 | mr-width100 |mr-width75|mr-width50|mr-width33|mr-width25|mr-width20|mr-width16|mr-width14|mr-width12|mr-width11|mr-width10|mr-width9 |mr-width8 |
@@ -43,10 +43,26 @@ Because the original values of the "size" variables are still handy and suitable
 
 *Despite their names the decimals are kept.*
 
-### How to change variables on breakpoints
-There are no variables for each breakpoint, instead you can **change their values dynamically** using CSS media queries:
+## How to change variables on breakpoints
+There are no variables for each breakpoint, instead you can **change their values dynamically**:
 
-> @media (max-width: 767px) {  
+### Using Mr.Dev.'s Framework
+
+If you are using *rem* and you want to reduce all sizes proportionally you can do the following:
+- Go to the settings of the plugin and enable *Styles Control*.
+- Go to the "Styles" tab.
+- On the breakpoints list you can change the size of the *Base* variable.
+
+If you want to change the value of a specific variable, the process is similar to a manual implementation but here you can use preset and custom breakpoints:
+- Go to the settings of the plugin and enable *Files & Media Manager*.
+- Go to the "Files / Media" tab.
+- Create a *.css* file and choose the breakpoint from the list.
+- Edit the file and use the example codes shown on the *Manual implementation" below.
+
+### Manual implementation
+Add the example code below into a CSS file.
+Then specify the breakpoint by adding the media attribute to that file or surround the code with a media query, example: *@media (max-width: 767px)*
+
 >   :root {  
 >   --size1: 100%;  
 >   --size2: 100%;  
@@ -62,17 +78,14 @@ There are no variables for each breakpoint, instead you can **change their value
 >   --size12: 100%;   
 >   --size13: 100%;   
 >   }  
-> }  
 
-*The example above sets all "sizes" variables to 100% width on the **default** phone breakpoint.*
+*The example above sets all "sizes" variables to 100% on the specified breakpoint.*
 
-If you are using ***rem*** and you want to reduce the size of everything **proportionally** you can do something like this *(Mr.Dev.'s Framework has a GUI for this method, allowing to keep using the breakpoints defined globally)*:
+If you are using ***rem*** and you want to reduce the size of everything **proportionally** you can do something like this:
 
-> @media (max-width: 767px) {  
 >   html {  
 >      font-size: 80%;  
->   }  
-> }
+>   }
 
-### Compatibility fix
+## Compatibility fix
 By default CSS variables [are not supported](https://caniuse.com/css-variables) by Internet Explorer. That browser uses the preset values shown above but you can use [this ponyfill](https://github.com/jhildenbiddle/css-vars-ponyfill), to make it fully compatible *(This ponyfill is already an included option on Mr.Dev.'s Framework)*.
