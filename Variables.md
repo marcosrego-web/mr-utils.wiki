@@ -53,7 +53,7 @@ If you are using *rem* and you want to reduce all sizes proportionally you can d
 - Go to the "Styles" tab.
 - On the breakpoints list you can change the size of the *Base* variable.
 
-If you want to change the value of a specific variable, the process is similar to a manual implementation but here you can use preset and custom breakpoints:
+If you want to change the value of a specific variable, the process is similar to a manual implementation but here it's easier for the user to use preset and custom breakpoints:
 - Go to the settings of the plugin and enable *Files & Media Manager*.
 - Go to the "Files / Media" tab.
 - Create a *.css* file and choose the breakpoint from the list.
