@@ -57,7 +57,7 @@ If you want to change the value of a specific variable, the process is similar t
 - Go to the settings of the plugin and enable *Files & Media Manager*.
 - Go to the "Files / Media" tab.
 - Create a *.css* file and choose the breakpoint from the list.
-- Edit the file and use the example codes shown on the *Manual implementation" below.
+- Edit the file and use the example codes shown on the *Manual implementation* below.
 
 ### Manual implementation
 Add the example code below into a CSS file.
