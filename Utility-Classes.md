@@ -79,7 +79,7 @@ Here is a list and short description of the actions that you can include on each
 | **hidescroll** | Hide the scroll bar without removing the ability to scroll. |
 | **horizontalscroll** | A set of properties that allows horizontal scrolling. |
 | **swipe** | Combines the properties of *horizontalscroll*, *hidescroll* and *grab*. *(Include utils.js to allow swipe on non-touch devices)* |
-|**scroll**| Allows overflow of an element *(It adds an overflow scrolling on iOS)*. |
+|**scroll**| Allows overflow of an element *(It includes support with iOS smooth scrolling)*. |
 |||
 |**relative / absolute / fixed / sticky** | Sets the position type of the element. |
 |**top**| Set of properties to position an element on the top. |
