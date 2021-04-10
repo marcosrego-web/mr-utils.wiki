@@ -76,6 +76,9 @@ Here is a list and short description of the actions that you can include on each
 | **nopaddingleft** | Forces removal of left padding. |
 | | |
 | **noscroll** | Forces overflow of an element to be hidden. |
+| **hidescroll** | Hide the scroll bar without removing the ability to scroll. |
+| **horizontalscroll** | A set of properties that allows horizontal scrolling. |
+| **swipe** | Combines the properties of *horizontalscroll*, *hidescroll* and *grab*. *(Include utils.js to allow swipe on non-touch devices)* |
 |**scroll**| Allows overflow of an element *(It adds an overflow scrolling on iOS)*. |
 |||
 |**relative / absolute / fixed / sticky** | Sets the position type of the element. |
