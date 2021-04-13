@@ -43,7 +43,7 @@ Here is a list and short description of the actions that you can include on each
 |**hide**| A set of properties that forces an element to be hidden. |
 |**show**| A set of properties to show an element that was hidden. |
 |||
-| **{0/12}perline + .mr-item** | Add the first to the parent element and the second to direct child elements, to fit a number of items per line on "flex columns" *(0 results on all on the same line)*. *Note: the second class does not need a breakpoint name.* |
+| **{0/12}perline + .mr-item** | A type of "grid system" called *perliner*. Include the first part on your class and add it to the parent element, then add the class 'mr-item' to direct child elements. That will fit the defined number of items on each line *(0perline means all on the same line)*. |
 | **size{1/13}** | Changes the width of a flex item to one of 13 values *(The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*.|
 | **order{-1/12}** | Changes the visual order of the flex item. |
 | **orderfirst** | Changes the flex item to first place on the visual order |
@@ -112,4 +112,4 @@ Combine multiple classes to easily make powerful responsive layouts.
 |:---------------------:|:--------------|
 | **mr-hide mr-phone-show** | Show element only on the phone breakpoint. |
 | **mr-desktop-6perline mr-laptop-4perline mr-tablet-3perline mr-phone-1perline** | Changes the number of child elements per line depending of the breakpoint. |
-| **mr-item mr-size10 mr-phone-size11** | Overrides the size of a specific item on a "perline" class and changes it on the phone breakpoint. |
+| **mr-item mr-padding mr-size10 mr-phone-size11** | Overrides the size of a specific item on a "perline" class, changes it on the phone breakpoint and adds a padding to it. |
