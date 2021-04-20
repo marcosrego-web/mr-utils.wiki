@@ -102,7 +102,7 @@ Here is a list and short description of the actions that you can include on each
 
 ## How to use
 
-Join prefix, an optional breakpoint and the action to form a class.
+Form a class by joining the prefix, an optional breakpoint and the action.
 
 Combine multiple classes to easily make powerful responsive layouts.
 
