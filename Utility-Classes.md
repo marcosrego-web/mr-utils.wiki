@@ -48,8 +48,8 @@ Here is a list and short description of the actions that you can include on each
 | **order{-1/12}** | Changes the visual order of the flex item. |
 | **orderfirst** | Changes the flex item to first place on the visual order |
 | **orderlast** | Changes the flex item to last place on the visual order |
-| **flex / block / none** | Sets the display type of the element. |
-| **visible / hidden** | Sets the visibility type and opacity of the element. |
+| **flex / block / none** | Forces the display type of the element. |
+| **visible / hidden** | Forces the visibility type and opacity of the element. |
 | **wrap** | Allows flex items to wrap into multiple lines. |
 | | |
 | **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
