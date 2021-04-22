@@ -1,5 +1,5 @@
 # Mr.Utils
-Utility classes and functions used by Mr.Dev.'s plugins, that can also be used on different environments.
+Utility classes and functions used on Mr.Dev.'s plugins, you can also use them in different environments.
 
 This wiki is a work in progress...
 
