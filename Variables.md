@@ -5,7 +5,7 @@ Mr.Utils preset variables allow to change the values of the properties that are 
 ### Using Mr.Dev.'s Framework
 - Go to the settings of the plugin and enable *Styles Control*.
 - Go to the "Styles" tab.
-- Find the variables that belong to Mr.Utils *(If you can't find, it means your theme does not support them but you can add them here or request a developer to do it for you)*.
+- Find the variables that belong to Mr.Utils *(If you can't find, it means your theme does not support them but you can add them on the "Styles" tab, or request a developer to do it for you)*.
 - Select the ones you need and change the values to your own.
 
 ### Manual implementation
