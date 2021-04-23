@@ -38,8 +38,6 @@ Here is a list and short description of the actions that you can include on each
 | action | description |
 |:-----------------------:| :--------------------|
 |||
-| **container** | A set of properties to create a container, with customizable [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) to change the default values for max-width and paddings. |
-| | |
 |**hide**| A set of properties that forces an element to be hidden. |
 |**show**| A set of properties to show an element that was hidden. |
 |||
@@ -95,6 +93,7 @@ Here is a list and short description of the actions that you can include on each
 |**aligncenter**| Sets the text alignment to the center. |
 |**alignright**| Sets the text alignment to the right. |
 |||
+| **container** | A set of properties to create a container, with customizable [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) to change the default values for max-width and paddings *(This action does not have breakpoints compatibility)*. |
 |**unset**| Inherits all styles of the element. *(This action does not have breakpoints compatibility)*. |
 |**nobullets**| Removes default bullets, paddings and margins from a list *(This action does not have breakpoints compatibility)*. |
 |**boxsize**| Sets the element and all child elements to a border-box box size *(This action does not have breakpoints compatibility)*. |
