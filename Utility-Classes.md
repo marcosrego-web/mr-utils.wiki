@@ -87,7 +87,7 @@ Here is a list and short description of the actions that you can include on each
 |**relative / absolute / fixed / sticky** | Sets the position type of the element. |
 |**top**| Set of properties to position an element on the top. |
 |**middle**| Set of properties to position an element vertically on the middle. |
-|**center**| Positions an element horizontally on the center. |
+|**center / marginauto**| Positions an element horizontally on the center. |
 |**bottom**| Set of properties to position an element on the bottom. |
 |**baseline**| Set of properties to position an element on the baseline. |
 |||
