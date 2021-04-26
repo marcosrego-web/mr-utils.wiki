@@ -1,5 +1,5 @@
 # Mr.Utils
-Utility classes and functions used on Mr.Dev.'s plugins, you can also use them in different environments.
+A front-end toolkit with utility classes, css variables and javascript functions. It's used on Mr.Dev.'s plugins and you can also use on your own development environment.
 
 This wiki is a work in progress...
 
