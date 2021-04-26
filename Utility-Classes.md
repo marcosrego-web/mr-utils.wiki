@@ -38,16 +38,17 @@ Here is a list and short description of the actions that you can include on each
 | action | description |
 |:-----------------------:| :--------------------|
 |||
-|**hide**| A set of properties that forces an element to be hidden. |
-|**show**| A set of properties to show an element that was hidden. |
-|||
-| **{0/12}perline + .mr-item** | A type of "grid system" called *perliner*. Include the first part on your class and add it to the parent element, then add the class 'mr-item' to direct child elements. This will fit the defined number of items on each line, keeping the same width between them *(0perline means all on the same line)*. |
+| **{0/12}perline + .mr-item** | A type of "grid system" called *perliner* that will fit the set number of child elements on each line *(0perline means all on the same line)*. This will keep the same width between all child items except when using *size* classes. |
 | **size{1/13}** | Changes the width of a perliner/flex item to one of 13 values *(The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*.|
 | **order{-1/12}** | Changes the visual order of the flex item. |
 | **orderfirst** | Changes the flex item to first place on the visual order |
 | **orderlast** | Changes the flex item to last place on the visual order |
+|||
 | **flex / block / none** | Forces the display type of the element. |
+|**hide**| A set of properties that forces an element to be hidden. |
+|**show**| A set of properties to show an element that was hidden. |
 | **visible / hidden** | Forces the visibility type and opacity of the element. |
+| **item** | Indicates that an element should be considered a flex item giving specific properties to it. |
 | **wrap** | Allows flex items to wrap into multiple lines. |
 | | |
 | **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
