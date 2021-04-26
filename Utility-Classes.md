@@ -48,7 +48,6 @@ Here is a list and short description of the actions that you can include on each
 |**hide**| A set of properties that forces an element to be hidden. |
 |**show**| A set of properties to show an element that was hidden. |
 | **visible / hidden** | Forces the visibility type and opacity of the element. |
-| **item** | Indicates that an element should be considered a flex item giving specific properties to it. |
 | **wrap** | Allows flex items to wrap into multiple lines. |
 | | |
 | **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
