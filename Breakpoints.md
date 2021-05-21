@@ -20,24 +20,23 @@ The 6 optional files have the following default names. The media queries are als
 
 #### Breakpoints Utility Classes
 * On the "Configuration" tab of the framework, you'll find "CSS Utils".
-* Select the breakpoints that you want and start using the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes) *(Other features/plugins might already use some of those breakpoints on specific pages)*.
+* Select the breakpoints that you want and start using the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes).
 
 #### Changing breakpoints media query values
 * Go to the settings page of the framework and find the "Styles" tab at the top *(If you can't find it, you might need to enable the option first on the configuration tab)*.
 * Find the breakpoints section at the end and change the values to your own.
 
 #### Adding custom breakpoints
-* Go to the settings page of the framework and find the "Styles" tab at the top *(If you can't find it, you might need to enable the option first on the configuration tab)*.
-* Find the breakpoints section at the end and increase the number of breakpoints.
-* Save and change the new created fields to your own values. The new breakpoints will now appear as options including the "CSS Utils" mentioned above.
-  
+* Go to the settings page of the framework and find the "Styles" tab at the top *(If you can't find it, you might need to enable the option first on the configuration tab)*.  
+* Find the breakpoints section at the end and increase the number of breakpoints.  
+* Save and change the new created fields to your own values. The new breakpoints will now appear as options including on the "CSS Utils".  
   
 ### Manual usage
 
 #### Adding the media queries
 
 The easiest manual way to add media queries is the recommended option if you have a tool to unify all the CSS files *(cloudflare/cache plugins)*.
-Simply choose which of the below lines you want to add to the `<head>` section:
+Simply choose which of the below lines you want to add to the `<head>` section and start using the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes):
 
 `<link rel='stylesheet' href='mr-utils/css/utils_landscape.css' media='(orientation: landscape)' />`  
 `<link rel='stylesheet' href='mr-utils/css/utils_portrait.css' media='(orientation: portrait)' />`  
