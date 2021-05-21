@@ -20,16 +20,16 @@ All classes have a small prefix to be sure to not conflict with other toolkits:
 
 ### Breakpoint
 
-Optionally include a breakpoint name on the class. Please note that you must include the specific breakpoint file on your project for the classes to work, more details on how and why will be added on this documentation soon. Classes without a breakpoint name will apply to all media. 
+Optionally include a breakpoint name on the class. Classes without a breakpoint name will apply to all media. Please note that you must include the specific breakpoint file on your project for the classes to work, [here you can find more details on how and why](https://github.com/marcosrego-web/mr-utils/wiki/Breakpoints).
 
-| default breakpoint name | suggested media query |
-|:-----------------------:| :--------------------:|
-| **phone-**   | (max-width: 767px)    |
-| **tablet-**   | (min-width: 768px) and (max-width: 959px)  |
-| **laptop-**   | (min-width: 960px) and (max-width: 1199px) |
-| **desktop-**   | (min-width: 1200px) |
-| **landscape-** | (orientation: landscape) |
-| **portrait-**  | (orientation: portrait) |
+| default breakpoint name |
+|:-----------------------:|
+| **phone-**   |
+| **tablet-**   |
+| **laptop-**   |
+| **desktop-**   |
+| **landscape-** |
+| **portrait-**  |
 
 ### Action
 
