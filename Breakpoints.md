@@ -1,10 +1,10 @@
 ## Overview
-Mr.Utils brings 6 optional CSS files allowing you to use the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes) at different breakpoints. Using extra files makes it possible to choose when and how to use those files **without needing a CSS preprocessor** and it also makes it easier to create new custom breakpoints.
+Mr.Utils brings six optional CSS files allowing you to use the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes) at different breakpoints. Using extra files makes it possible to choose when and how to use those files **without needing a CSS preprocessor** and it also makes it easier to create new custom breakpoints.
 
 ### Default breakpoints
-The 6 optional files have the following default names. The media queries are also a suggestion, check the "How to use" section below to know more.
+The six breakpoint files have the following default names. The media queries are also a suggestion, check the "How to use" section below to know more.
 
-| default breakpoint file name | suggested media query |
+| default file name | suggested media query |
 |:-----------------------:| :--------------------:|
 | **utils_phone.css**   | (max-width: 767px)    |
 | **utils_tablet.css**   | (min-width: 768px) and (max-width: 959px)  |
