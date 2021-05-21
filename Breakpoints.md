@@ -53,8 +53,8 @@ Using the above without a CSS unifier increases the amount of HTTP requests. Oth
 #### Adding Custom Breakpoints
 
 With more files you can add more breakpoint names and media queries:
-1. Start by copying one of the given breakpoint files, 'utils_desktop.css' for this example.
-2. Change the file name to the name of your breakpoint, 'utils_notmobile.css' for this example.
+1. Start by copying one of the given breakpoint files. For this example copy the file 'utils_desktop.css'.  
+2. Change the file name to the name of your breakpoint. For this example rename it 'utils_notmobile.css' .
 2. Use your favorite code editor to find and replace all instances of '-desktop-' with '-notmobile-'.
 3. Save the file and load it with your own media query following the methods explained above. For this example that would be:  
-`<link rel='stylesheet' href='mr-utils/css/utils_notmobile.css' media='(min-width: 767px)' />`
+`<link rel='stylesheet' href='mr-utils/css/utils_notmobile.css' media='(min-width: 768px)' />`
