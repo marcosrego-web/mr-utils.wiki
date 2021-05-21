@@ -32,7 +32,7 @@ The values you see below are the **preset ones**.
 >   --offcanvas-background-color: #FFF;  
 >   --offcanvas-text-color: #000;  
 >   --offcanvas-toggle-color: #000;  
->   --offcanvas-width: 100%;  
+>   --offcanvas-size: 100%;  
 > }
 
 ## Extra classes for sizes
