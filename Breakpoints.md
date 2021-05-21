@@ -4,14 +4,14 @@ Mr.Utils brings 6 optional CSS files allowing you to use the [utility classes](h
 ### Default breakpoints
 The 6 optional files have the following default names. The media queries are also a suggestion, check the "How to use" section below to know more.
 
-| default breakpoint name | suggested media query |
+| default breakpoint file name | suggested media query |
 |:-----------------------:| :--------------------:|
-| **phone-**   | (max-width: 767px)    |
-| **tablet-**   | (min-width: 768px) and (max-width: 959px)  |
-| **laptop-**   | (min-width: 960px) and (max-width: 1199px) |
-| **desktop-**   | (min-width: 1200px) |
-| **landscape-** | (orientation: landscape) |
-| **portrait-**  | (orientation: portrait) |
+| **utils_phone.css**   | (max-width: 767px)    |
+| **utils_tablet.css**   | (min-width: 768px) and (max-width: 959px)  |
+| **utils_laptop.css**   | (min-width: 960px) and (max-width: 1199px) |
+| **utils_desktop.css**   | (min-width: 1200px) |
+| **utils_landscape.css** | (orientation: landscape) |
+| **utils_portrait.css**  | (orientation: portrait) |
   
   
 ## How to use
