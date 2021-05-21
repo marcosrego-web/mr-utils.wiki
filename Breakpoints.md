@@ -12,7 +12,8 @@ The 6 optional files have the following default names. The media queries are als
 | **desktop-**   | (min-width: 1200px) |
 | **landscape-** | (orientation: landscape) |
 | **portrait-**  | (orientation: portrait) |
-
+  
+  
 ## How to use
 
 ### Using Mr.Dev.'s Framework
@@ -21,7 +22,7 @@ The 6 optional files have the following default names. The media queries are als
 * On the "Configuration" tab of the framework, you'll find "CSS Utils".
 * Select the breakpoints that you want and start using the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes) *(Other features/plugins might already use some of those breakpoints on specific pages)*.
 
-#### Changing breakpoints media queries values
+#### Changing breakpoints media query values
 * Go to the settings page of the framework and find the "Styles" tab at the top *(If you can't find it, you might need to enable the option first on the configuration tab)*.
 * Find the breakpoints section at the end and change the values to your own.
 
@@ -29,9 +30,25 @@ The 6 optional files have the following default names. The media queries are als
 * Go to the settings page of the framework and find the "Styles" tab at the top *(If you can't find it, you might need to enable the option first on the configuration tab)*.
 * Find the breakpoints section at the end and increase the number of breakpoints.
 * Save and change the new created fields to your own values. The new breakpoints will now appear as options including the "CSS Utils" mentioned above.
-
+  
+  
 ### Manual usage
-*Documentation for this part is on the works...*
+
+#### Adding the media queries
+
+The easiest manual way to add media queries is the recommended option if you have a tool to unify all the CSS files *(cloudflare/cache plugins)*.
+Simply choose which of the below lines you want to add to the `<head>` section:
+
+`<link rel='stylesheet' href='mr-utils/css/utils_landscape.css' media='(orientation: landscape)' />`  
+`<link rel='stylesheet' href='mr-utils/css/utils_portrait.css' media='(orientation: portrait)' />`  
+`<link rel='stylesheet' href='mr-utils/css/utils_desktop.css' media='(min-width: 1200px)' />`  
+`<link rel='stylesheet' href='mr-utils/css/utils_laptop.css' media='(min-width: 960px) and (max-width: 1199px)' />`  
+`<link rel='stylesheet' href='mr-utils/css/utils_tablet.css' media='(min-width: 768px) and (max-width: 959px)' />`  
+`<link rel='stylesheet' href='mr-utils/css/utils_phone.css' media='(max-width: 767px)' />` 
+
+Using the above without a CSS unifier increases the amount of HTTP requests. Other options to include the breakpoints without affecting performance are:
+* If you are using a CSS preprocessor, include the breakpoint files on your compilation wrapped by media queries.
+* If you are not using a CSS preprocessor, the only option left is to copy the content of the breakpoint files into your own CSS and wrap that with the intended media query.
 
 #### Adding Custom Breakpoints
 
@@ -39,4 +56,5 @@ With more files you can add more breakpoint names and media queries:
 1. Start by copying one of the given breakpoint files, 'utils_desktop.css' for this example.
 2. Change the file name to the name of your breakpoint, 'utils_notmobile.css' for this example.
 2. Use your favorite code editor to find and replace all instances of '-desktop-' with '-notmobile-'.
-3. Save the file and load it with your own media queries, by following one of the methods given above.
+3. Save the file and load it with your own media query following the methods explained above. For this example that would be:  
+`<link rel='stylesheet' href='mr-utils/css/utils_notmobile.css' media='(min-width: 767px)' />`
