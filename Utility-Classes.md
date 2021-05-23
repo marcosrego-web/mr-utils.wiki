@@ -102,11 +102,15 @@ Here is a list and short description of the actions that you can include on each
 
 ## How to use
 
+### Mr.Dev.'s Plugins
+
+Mr.Dev.'s framework, widget and module automatically form some of the classes, depending of the selected options throughout the settings.
+
+### Manual implementation
+
 Form a class by joining the prefix, an optional breakpoint and the action.
 
 Combine multiple classes to easily make powerful responsive layouts.
-
-*Mr.Dev.'s framework and plugins automatically form classes, depending of the selected options throughout the settings.*
 
 ## Examples
 
