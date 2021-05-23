@@ -59,7 +59,7 @@ If you want to change the value of a specific variable, the process is similar t
 
 ### Manual implementation
 Add the example code below into a CSS file.
-Then specify the breakpoint by adding the media attribute to that file or surround the code with a media query, example: *@media (max-width: 767px)*
+Then specify the breakpoint by adding the media attribute to that file or wrap the code with a media query, example: *@media (max-width: 767px)*
 
 >   :root {  
 >   --size1: 100%;  
