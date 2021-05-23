@@ -58,7 +58,7 @@ If you want to change the value of a specific variable, the process is similar t
 - Edit the file and use the example codes [shown on the *Manual implementation* below](https://github.com/marcosrego-web/mr-utils/wiki/Variables#manual-implementation-1).
 
 ### Manual implementation
-Add one of the code examples below into a CSS file and change the values to your own.
+Add the code examples below into a CSS file and change the values to your own.
 Then specify the breakpoint by adding the media attribute to that file or wrap the code with a media query, example: *@media (max-width: 767px)*
 
 >   :root {  
@@ -83,7 +83,7 @@ Then specify the breakpoint by adding the media attribute to that file or wrap t
 >      font-size: 80%;  
 >   }
 
-*The example above changes **proportionally** the size of all elements that have a *rem* unit.
+*The example above changes **proportionally** the size of all elements that have a *rem* unit on the specified breakpoint.*
 
 ## Compatibility fix
 By default CSS variables [are not supported](https://caniuse.com/css-variables) by Internet Explorer. That browser uses the preset values [shown above](https://github.com/marcosrego-web/mr-utils/wiki/Variables#manual-implementation) but you can use [this ponyfill](https://github.com/jhildenbiddle/css-vars-ponyfill), to make it fully compatible *(This ponyfill is already an included option on Mr.Dev.'s Framework)*.
