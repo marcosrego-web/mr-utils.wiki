@@ -55,10 +55,10 @@ If you are using *rem* and you want to reduce all sizes proportionally you can d
 If you want to change the value of a specific variable, the process is similar to a manual implementation but here it's easier for the user to use [preset and custom breakpoints](https://github.com/marcosrego-web/mr-utils/wiki/Breakpoints):
 - Go to the settings page of the framework and find the "Files / Media" tab at the top (If you can't find it, you might need to enable the option first on the configuration tab).
 - Create a *.css* file and choose the breakpoint from the list.
-- Edit the file and use the example codes shown on the *Manual implementation* below.
+- Edit the file and use the example codes [shown on the *Manual implementation* below](https://github.com/marcosrego-web/mr-utils/wiki/Variables#manual-implementation-1).
 
 ### Manual implementation
-Add the example code below into a CSS file.
+Add one of the code examples below into a CSS file and change the values to your own.
 Then specify the breakpoint by adding the media attribute to that file or wrap the code with a media query, example: *@media (max-width: 767px)*
 
 >   :root {  
@@ -79,11 +79,11 @@ Then specify the breakpoint by adding the media attribute to that file or wrap t
 
 *The example above sets all "sizes" variables to 100% on the specified breakpoint.*
 
-If you are using ***rem*** and you want to reduce the size of everything **proportionally** you can do something like this:
-
 >   html {  
 >      font-size: 80%;  
 >   }
+
+*The example above changes **proportionally** the size of all elements that have a *rem* unit.
 
 ## Compatibility fix
 By default CSS variables [are not supported](https://caniuse.com/css-variables) by Internet Explorer. That browser uses the preset values [shown above](https://github.com/marcosrego-web/mr-utils/wiki/Variables#manual-implementation) but you can use [this ponyfill](https://github.com/jhildenbiddle/css-vars-ponyfill), to make it fully compatible *(This ponyfill is already an included option on Mr.Dev.'s Framework)*.
