@@ -52,7 +52,7 @@ If you are using *rem* and you want to reduce all sizes proportionally you can d
 - Go to the settings page of the framework and find the "Styles" tab at the top (If you can't find it, you might need to enable the option first on the configuration tab).
 - On the breakpoints list change the size of the *Base* variable.
 
-If you want to change the value of a specific variable, the process is similar to a manual implementation but here it's easier for the user to use preset and custom breakpoints:
+If you want to change the value of a specific variable, the process is similar to a manual implementation but here it's easier for the user to use [preset and custom breakpoints](https://github.com/marcosrego-web/mr-utils/wiki/Breakpoints):
 - Go to the settings page of the framework and find the "Files / Media" tab at the top (If you can't find it, you might need to enable the option first on the configuration tab).
 - Create a *.css* file and choose the breakpoint from the list.
 - Edit the file and use the example codes shown on the *Manual implementation* below.
