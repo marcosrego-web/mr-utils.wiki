@@ -83,7 +83,7 @@ Then specify the breakpoint by adding the media attribute to that file or wrap t
 >      font-size: 80%;  
 >   }
 
-*The example above changes proportionally the font-size of all elements that have a *rem* unit on the specified breakpoint.*
+*The example above changes proportionally size of all elements that have a *rem* unit on the specified breakpoint.*
 
 ## Compatibility fix
 By default CSS variables [are not supported](https://caniuse.com/css-variables) by Internet Explorer. That browser uses the preset values [shown above](https://github.com/marcosrego-web/mr-utils/wiki/Variables#manual-implementation) but you can use [this ponyfill](https://github.com/jhildenbiddle/css-vars-ponyfill), to make it fully compatible *(This ponyfill is already an included option on Mr.Dev.'s Framework)*.
