@@ -106,6 +106,8 @@ Form a class by joining the prefix, an optional breakpoint and the action.
 
 Combine multiple classes to easily make powerful responsive layouts.
 
+*Mr.Dev.'s framework and plugins automatically form classes, depending of the selected options throughout the settings.*
+
 ## Examples
 
 |classes                | description   |
