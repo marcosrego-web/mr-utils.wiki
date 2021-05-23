@@ -35,7 +35,7 @@ The six breakpoint files have the following default names. The media queries are
 
 #### Adding the media queries
 
-The easiest manual way to add media queries is the recommended option if you have a tool to unify all the CSS files *(cloudflare/cache plugins)*.
+The easiest manual way to add media queries is the recommended option **if you have a tool to unify all the CSS files *(cloudflare/cache plugins)***.
 Simply choose which of the below lines you want to add to the `<head>` section and start using the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes):
 
 `<link rel='stylesheet' href='mr-utils/css/utils_landscape.css' media='(orientation: landscape)' />`  
