@@ -60,6 +60,7 @@ Here is a list and short description of the actions that you can include on each
 | **nomarginright** | Forces removal of right margin. |
 | **nomarginbottom** | Forces removal of bottom margin. |
 | **nomarginleft** | Forces removal of left margin. |
+|||
 | **padding** | Adds padding to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
 | **paddingtop** | Adds padding to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
 | **paddingright** | Adds padding to right with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
@@ -81,7 +82,7 @@ Here is a list and short description of the actions that you can include on each
 |**alignleft**| Sets the text alignment to the left. |
 |**aligncenter**| Sets the text alignment to the center. |
 |**alignright**| Sets the text alignment to the right. |
-| | **Functionalities** |
+| | **Misc.** |
 | **noscroll** | Forces overflow of an element to be hidden. |
 | **hidescroll** | Hide the scroll bar without removing the ability to scroll. |
 | **horizontalscroll** | A set of properties that allows horizontal scrolling. |
