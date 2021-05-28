@@ -45,7 +45,7 @@ Simply choose which of the below lines you want to add to the `<head>` section a
 `<link rel='stylesheet' href='mr-utils/css/utils_tablet.css' media='(min-width: 768px) and (max-width: 959px)' />`  
 `<link rel='stylesheet' href='mr-utils/css/utils_phone.css' media='(max-width: 767px)' />` 
 
-Using the above without a CSS unifier increases the amount of HTTP requests. Other options to include the breakpoints without affecting performance are:
+Using the above without a CSS unifier increases the amount of HTTP requests. Other options to add the media queries without affecting performance are:
 * If you are using a CSS preprocessor, include the breakpoint files on your compilation wrapped by media queries.
 * If you are not using a CSS preprocessor, the only option left is to copy the content of the breakpoint files into your own CSS and wrap that with the intended media query.
 
