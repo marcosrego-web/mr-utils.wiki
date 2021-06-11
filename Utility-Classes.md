@@ -49,6 +49,7 @@ Here is a list and short description of the actions that you can include on each
 | **flex / block / none** | Forces the display type of the element. |
 | **visible / hidden** | Forces the visibility type and opacity of the element. |
 | **wrap** | Allows flex items to wrap into multiple lines. |
+| **nowrap** | Forces a flex item to not wrap into multiple lines. |
 | | **Spacing** |
 | **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
 | **margintop** | Adds margin to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
