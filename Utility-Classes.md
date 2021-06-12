@@ -43,6 +43,7 @@ Here is a list and short description of the actions that you can include on each
 | **order{-1/12}** | Changes the visual order of the perliner/flex item. |
 | **orderfirst** | Changes the perliner/flex item to first place on the visual order |
 | **orderlast** | Changes the perliner/flex item to last place on the visual order |
+|||
 || **Display** |
 |**hide**| A set of properties that forces an element to be hidden. |
 |**show**| A set of properties to show an element that was hidden. |
@@ -50,6 +51,7 @@ Here is a list and short description of the actions that you can include on each
 | **visible / hidden** | Forces the visibility type and opacity of the element. |
 | **wrap** | Allows flex items to wrap into multiple lines. |
 | **nowrap** | Forces a flex item to not wrap into multiple lines. |
+|||
 | | **Spacing** |
 | **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
 | **margintop** | Adds margin to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
@@ -72,6 +74,7 @@ Here is a list and short description of the actions that you can include on each
 | **nopaddingright** | Forces removal of right padding. |
 | **nopaddingbottom** | Forces removal of bottom padding. |
 | **nopaddingleft** | Forces removal of left padding. |
+|||
 || **Placement** |
 |**relative / absolute / fixed / sticky** | Sets the position type of the element. |
 |**top**| Set of properties to position an element on the top. |
@@ -83,6 +86,7 @@ Here is a list and short description of the actions that you can include on each
 |**alignleft**| Sets the text alignment to the left. |
 |**aligncenter**| Sets the text alignment to the center. |
 |**alignright**| Sets the text alignment to the right. |
+|||
 | | **Misc.** |
 | **noscroll** | Forces overflow of an element to be hidden. |
 | **hidescroll** | Hide the scroll bar without removing the ability to scroll. |
@@ -92,12 +96,13 @@ Here is a list and short description of the actions that you can include on each
 | **swipecontent** | Same as above but applied on the child elements. |
 |**scroll**| Allows overflow of an element *(It includes support with iOS smooth scrolling)*. |
 |||
-| **container** | A set of properties to create a container, with customizable [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) to change the default values for max-width and paddings *(This action does not have breakpoints compatibility)*. |
-|**unset**| Inherits all styles of the element. *(This action does not have breakpoints compatibility)*. |
-|**nobullets**| Removes default bullets, paddings and margins from a list *(This action does not have breakpoints compatibility)*. |
-|**boxsize**| Sets the element and all child elements to a border-box box size *(This action does not have breakpoints compatibility)*. |
+| | **Other actions *(without breakpoints compatibility)*** |
+| **container** | A set of properties to create a container, with customizable [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) to change the default values for max-width and paddings. |
+|**unset**| Inherits all styles of the element. |
+|**nobullets**| Removes default bullets, paddings and margins from a list. |
+|**boxsize**| Sets the element and all child elements to a border-box box size. |
 |||
-|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements *(This action does not have breakpoints compatibility)*. |
+|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements. |
 
 ## How to use
 
