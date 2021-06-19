@@ -96,7 +96,7 @@ Here is a list and short description of the actions that you can include on each
 | **swipecontent** | Same as above but applied on the child elements. |
 |**scroll**| Allows overflow of an element *(It includes support with iOS smooth scrolling)*. |
 |||
-| | **Other actions *(without breakpoints compatibility)*** |
+| | **Other actions *(but without breakpoints compatibility)*** |
 | **container** | A set of properties to create a container, with customizable [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) to change the default values for max-width and paddings. |
 |**unset**| Inherits all styles of the element. |
 |**nobullets**| Removes default bullets, paddings and margins from a list. |
