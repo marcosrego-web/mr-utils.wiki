@@ -11,27 +11,27 @@ Add the below code on a css loaded **before** Mr.Utils, select the ones you need
 The values you see below are the **preset ones**.
 
 > :root {  
->   --padding: 0.75rem;  
->   --margin: 1.5rem;  
->   --container: 75rem;  
->   --transition-duration: 0.5s;  
->   --size1: 8.333333333333333%;  
->   --size2: 9.090909090909091%;  
->   --size3: 10%;  
->   --size4: 11.11111111111111%;  
->   --size5: 12.5%;  
->   --size6: 14.28571428571429%;  
->   --size7: 16.66666666666667%;  
->   --size8: 20%;  
->   --size9: 25%;  
->   --size10: 33.33333333333333%;  
->   --size11: 50%;  
->   --size12: 75%;  
->   --size13: 100%;  
->   --offcanvas-background-color: #FFF;  
->   --offcanvas-text-color: #000;  
->   --offcanvas-toggle-color: #000;  
->   --offcanvas-size: 100%;  
+>   --padding: **0.75rem**;  
+>   --margin: **1.5rem**;  
+>   --container: **75rem**;  
+>   --transition-duration: **0.5s**;  
+>   --size1: **8.333333333333333%**;  
+>   --size2: **9.090909090909091%**;  
+>   --size3: **10%**;  
+>   --size4: **11.11111111111111%**;  
+>   --size5: **12.5%**;  
+>   --size6: **14.28571428571429%**;  
+>   --size7: **16.66666666666667%**;  
+>   --size8: **20%**;  
+>   --size9: **25%**;  
+>   --size10: **33.33333333333333%**;  
+>   --size11: **50%**;  
+>   --size12: **75%**;  
+>   --size13: **100%**;  
+>   --offcanvas-background-color: **#FFF**;  
+>   --offcanvas-text-color: **#000**;  
+>   --offcanvas-toggle-color: **#000**;  
+>   --offcanvas-size: **100%**;  
 > }
 
 ## Extra classes for sizes
