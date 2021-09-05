@@ -35,24 +35,30 @@ Optionally include a breakpoint name on the class. Classes without a breakpoint 
 
 Here is a list and short description of the actions that you can include on each class. The most common ones will be described more in depth on the documentation. 
 
+#### **Layout**
+
 | action | description |
 |:-----------------------:| :--------------------|
-|| **Layout** |
 | **{0/12}perline** | A type of "grid system" called *perliner* that will fit the set number of child elements on each line *(0perline means all on the same line)*. This will keep the same width between all child items except when using *size* classes. |
 | **size{1/13}** | Changes the width of a perliner/flex item to one of 13 values *(The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*.|
 | **order{-1/12}** | Changes the visual order of the perliner/flex item. |
 | **orderfirst** | Changes the perliner/flex item to first place on the visual order |
 | **orderlast** | Changes the perliner/flex item to last place on the visual order |
-|||
-|| **Display** |
+
+#### **Display**
+
+| action | description |
+|:-----------------------:| :--------------------|
 |**hide**| A set of properties that forces an element to be hidden. |
 |**show**| A set of properties to show an element that was hidden. |
 | **flex / block / none** | Forces the display type of the element. |
 | **visible / hidden** | Forces the visibility type and opacity of the element. |
 | **wrap** | Allows flex items to wrap into multiple lines. |
 | **nowrap** | Forces a flex item to not wrap into multiple lines. |
-|||
-| | **Spacing** |
+
+#### **Spacing**
+| action | description |
+|:-----------------------:| :--------------------|
 | **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
 | **margintop** | Adds margin to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
 | **marginright** | Adds margin to right with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
@@ -74,22 +80,28 @@ Here is a list and short description of the actions that you can include on each
 | **nopaddingright** | Forces removal of right padding. |
 | **nopaddingbottom** | Forces removal of bottom padding. |
 | **nopaddingleft** | Forces removal of left padding. |
-|||
-|| **Placement** |
+
+#### **Placement**
+| action | description |
+|:-----------------------:| :--------------------|
 |**relative / absolute / fixed / sticky** | Sets the position type of the element. |
 |**top**| Set of properties to position an element on the top. |
 |**middle**| Set of properties to position an element vertically on the middle. |
 |**center / marginauto**| Positions an element horizontally on the center. |
 |**bottom**| Set of properties to position an element on the bottom. |
 |**baseline**| Set of properties to position an element on the baseline. |
-|||
-| | **Text** |
+
+#### **Text**
+| action | description |
+|:-----------------------:| :--------------------|
 |**alignleft**| Sets the text alignment to the left. |
 |**aligncenter**| Sets the text alignment to the center. |
 |**alignright**| Sets the text alignment to the right. |
 |**fontsize{1/7}**| Changes the font-size of an element to one of 7 default values *(The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
-|||
-| | **Misc.** |
+
+#### **Misc.**
+| action | description |
+|:-----------------------:| :--------------------|
 | **noscroll** | Forces overflow of an element to be hidden. |
 | **hidescroll** | Hide the scroll bar without removing the ability to scroll. |
 | **horizontalscroll** | A set of properties that allows horizontal scrolling. |
@@ -97,8 +109,10 @@ Here is a list and short description of the actions that you can include on each
 | **swipe** | Combines the properties of *horizontalscroll*, *hidescroll* and *grab*. *(Include utils.js to allow swipe on non-touch devices)* |
 | **swipecontent** | Same as above but applied on the child elements. |
 |**scroll**| Allows overflow of an element *(It includes support with iOS smooth scrolling)*. |
-|||
-| | **Other actions *(but without breakpoints compatibility)*** |
+
+#### **Other actions *(without breakpoints compatibility)***
+| action | description |
+|:-----------------------:| :--------------------|
 | **container** | A set of properties to create a container, with customizable [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) to change the default values for max-width and paddings. |
 |**unset**| Inherits all styles of the element. |
 |**nobullets**| Removes default bullets, paddings and margins from a list. |
