@@ -39,7 +39,7 @@ Here is a list and short description of the actions that you can include on each
 
 | action | description |
 |:-----------------------:| :--------------------|
-| **{0/12}perline** | Add it on a parent element to apply a type of "grid system" called *perliner*, it will fit the set number of child elements on each line *(0perline means all on the same line)*. This will keep the same width between all child items except when using *size* or *width* classes. |
+| **{0/12}perline** | Add it on a parent element to apply a type of "grid system" called *perliner*. It will fit the set number of child elements on each line *(0perline means all on the same line)*. This will keep the same width between all child items except when using *size* or *[width](https://github.com/marcosrego-web/mr-utils/wiki/Variables#extra-classes-for-sizes)* classes. |
 | **size{1/13}** | Changes the width of a perliner/flex item to one of 13 values *(The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*.|
 | **order{-1/12}** | Changes the visual order of the perliner/flex item. |
 | **orderfirst** | Changes the perliner/flex item to first place on the visual order |
