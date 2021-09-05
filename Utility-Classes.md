@@ -87,7 +87,7 @@ Here is a list and short description of the actions that you can include on each
 |**alignleft**| Sets the text alignment to the left. |
 |**aligncenter**| Sets the text alignment to the center. |
 |**alignright**| Sets the text alignment to the right. |
-|**font-size{1/7}**| Changes the font-size of an element to one of 7 default values *(The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
+|**fontsize{1/7}**| Changes the font-size of an element to one of 7 default values *(The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
 |||
 | | **Misc.** |
 | **noscroll** | Forces overflow of an element to be hidden. |
