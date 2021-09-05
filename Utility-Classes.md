@@ -2,7 +2,7 @@
 
 (...) All classes were made to be easy to understand and therefore easier to explain to the end-user. They are structured in a concise way with clear names for the breakpoints.
 
-You'll find classes to show/hide elements, to align and position them, classes to remove or apply margins and paddings *(with a css variable to customize their values if needed)*, classes to create flexible columns, to visually reorder the elements, to scroll or not scroll containers and more...
+You'll find classes to show/hide elements, to align and position them, to remove or apply margins and paddings *(with a css variable to customize their values if needed)*, to change font-size, to create flexible columns, to visually reorder the elements, to scroll or not scroll containers and more...
 
 ## Structure
 
