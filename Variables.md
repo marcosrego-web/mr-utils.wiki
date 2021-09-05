@@ -68,19 +68,19 @@ Add the code examples below into a CSS file and change the values to your own.
 Then specify the breakpoint by adding the media attribute to that file or wrap the code with a media query, example: *@media (max-width: 767px)*
 
 >   :root {  
->   --size1: 100%;  
->   --size2: 100%;  
->   --size3: 100%;  
->   --size4: 100%;  
->   --size5: 100%;  
->   --size6: 100%;  
->   --size7: 100%;  
->   --size8: 100%;  
->   --size9: 100%;  
->   --size10: 100%;  
->   --size11: 100%;  
->   --size12: 100%;   
->   --size13: 100%;   
+>   --size-1: 100%;  
+>   --size-2: 100%;  
+>   --size-3: 100%;  
+>   --size-4: 100%;  
+>   --size-5: 100%;  
+>   --size-6: 100%;  
+>   --size-7: 100%;  
+>   --size-8: 100%;  
+>   --size-9: 100%;  
+>   --size-10: 100%;  
+>   --size-11: 100%;  
+>   --size-12: 100%;   
+>   --size-13: 100%;   
 >   }  
 
 *The example above sets all "sizes" variables to 100%, on the specified breakpoint.*
