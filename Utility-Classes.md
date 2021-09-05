@@ -98,6 +98,9 @@ Here is a list and short description of the actions that you can include on each
 |**aligncenter**| Sets the text alignment to the center. |
 |**alignright**| Sets the text alignment to the right. |
 |**fontsize{1/7}**| Changes the font-size of an element to one of 7 default values *(The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
+|**smallfontsize**| Changes the font-size of an element to the value defined by the variable --font-size-1. |
+|**mediumfontsize**| Changes the font-size of an element to the value defined by the variable --font-size-5. |
+|**largefontsize**| Changes the font-size of an element to the value defined by the variable --font-size-7. |
 
 #### **Misc.**
 | action | description |
