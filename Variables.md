@@ -1,10 +1,10 @@
 ## Overview
 Mr.Utils preset variables allow to change the values of the properties that are used on each [utility class](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes).
+- Find the variables that belong to Mr.Utils and change the values to your own. *(If you can't find them, it means your theme does not support them by 
 
 ## How to do
 ### Using Mr.Dev.'s Framework
-- Go to the settings page of the framework and find the "Styles" tab at the top *(If you can't find it, you might need to enable the option first on the configuration tab)*.
-- Find the variables that belong to Mr.Utils and change the values to your own. *(If you can't find them, it means your theme does not support them by default, but you can still add them by increasing the number of colors/sizes)*.
+- Go to the settings page of the framework and find the "Styles" tab at the top *(If you can't find it, you might need to enable the option first on the configuration tab)*.default, but you can still add them by increasing the number of colors/sizes)*.
 
 ### Manual implementation
 Add the below code on a css loaded **before** Mr.Utils, select the ones you need and change the values to your own.  
@@ -15,19 +15,26 @@ The values you see below are the **preset ones**.
 >   --margin: **1.5rem**;  
 >   --container: **75rem**;  
 >   --transition-duration: **0.5s**;  
->   --size1: **8.333333333333333%**;  
->   --size2: **9.090909090909091%**;  
->   --size3: **10%**;  
->   --size4: **11.11111111111111%**;  
->   --size5: **12.5%**;  
->   --size6: **14.28571428571429%**;  
->   --size7: **16.66666666666667%**;  
->   --size8: **20%**;  
->   --size9: **25%**;  
->   --size10: **33.33333333333333%**;  
->   --size11: **50%**;  
->   --size12: **75%**;  
->   --size13: **100%**;  
+>   --size-1: **8.333333333333333%**;  
+>   --size-2: **9.090909090909091%**;  
+>   --size-3: **10%**;  
+>   --size-4: **11.11111111111111%**;  
+>   --size-5: **12.5%**;  
+>   --size-6: **14.28571428571429%**;  
+>   --size-7: **16.66666666666667%**;  
+>   --size-8: **20%**;  
+>   --size-9: **25%**;  
+>   --size-10: **33.33333333333333%**;  
+>   --size-11: **50%**;  
+>   --size-12: **75%**;  
+>   --size-13: **100%**;  
+>   --font-size-1: **0.625rem**;  
+>   --font-size-2: **0.75rem**;  
+>   --font-size-3: **0.875rem**;  
+>   --font-size-4: **1rem**;  
+>   --font-size-5: **1.17rem**;  
+>   --font-size-6: **1.125rem**;  
+>   --font-size-7: **2rem**;  
 >   --offcanvas-background-color: **#FFF**;  
 >   --offcanvas-text-color: **#000**;  
 >   --offcanvas-toggle-color: **#000**;  
