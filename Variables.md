@@ -4,7 +4,8 @@ Mr.Utils preset variables allow to change the values of the properties that are 
 
 ## How to do
 ### Using Mr.Dev.'s Framework
-- Go to the settings page of the framework and find the "Styles" tab at the top *(If you can't find it, you might need to enable the option first on the configuration tab)*.default, but you can still add them by increasing the number of colors/sizes)*.
+- Go to the settings page of the framework and find the "Styles" tab at the top (If you can't find it, you might need to enable the option first on the configuration tab).
+- Find the variables that belong to Mr.Utils and change the values to your own. (If you can't find them, it means your theme does not support them by default, but you can still add them by increasing the number of colors/sizes).
 
 ### Manual implementation
 Add the below code on a css loaded **before** Mr.Utils, select the ones you need and change the values to your own.  
