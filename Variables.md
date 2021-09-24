@@ -1,6 +1,5 @@
 ## Overview
 Mr.Utils preset variables allow to change the values of the properties that are used on each [utility class](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes).
-- Find the variables that belong to Mr.Utils and change the values to your own. *(If you can't find them, it means your theme does not support them by 
 
 ## How to do
 ### Using Mr.Dev.'s Framework
