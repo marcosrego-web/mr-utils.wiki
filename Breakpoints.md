@@ -19,7 +19,7 @@ The six breakpoint files have the following default names. The media queries are
 
 #### Breakpoints Utility Classes
 * On the "Configuration" tab of the framework, you'll find "CSS Utils".
-* Select the breakpoints that you want and start using them by forming [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes).
+* Select the breakpoints that you want, save and start using the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes). You can add them on each block advanced section, on Custom HTML and more.
 
 #### Changing breakpoints media query values
 * Go to the settings page of the framework and find the "Styles" tab at the top *(If you can't find it, you might need to enable the option first on the configuration tab)*.
