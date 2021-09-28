@@ -37,27 +37,27 @@ The six breakpoint files have the following default names. The media queries are
 The easiest manual way to add media queries is the recommended option **if you have a tool to unify all the CSS files *(cloudflare/cache plugins)***.
 Simply choose which of the below lines you want to add to the `<head>` section and start using the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes):
 
-##### **Landscape:**
+##### **Landscape**
 
 `<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_landscape.css' media='(orientation: landscape)' />`  
 
-##### **Portrait:**
+##### **Portrait**
 
 `<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_portrait.css' media='(orientation: portrait)' />`  
 
-##### **Desktop:**
+##### **Desktop**
 
 `<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_desktop.css' media='(min-width: 1200px)' />`  
 
-##### **Laptop:**
+##### **Laptop**
 
 `<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_laptop.css' media='(min-width: 960px) and (max-width: 1199px)' />`  
 
-##### **Tablet:**
+##### **Tablet**
 
 `<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_tablet.css' media='(min-width: 768px) and (max-width: 959px)' />`  
 
-##### **Phone:**
+##### **Phone**
 
 `<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/css/utils_phone.css' media='(max-width: 767px)' />` 
 
