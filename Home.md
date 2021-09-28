@@ -25,3 +25,23 @@ This wiki is a work in progress...
 | Offcanvas | Parallax | Copy | Toggles |
 | --------- | -------- | -----|------------- |
 | A combination of CSS classes with a javascript event listener, to easily create a simple yet effective **offcanvas section** and a **hamburger button** to toggle it. The same used on Mr.Dev.'s Framework. | A CSS class that triggers a javascript function to add a parallax effect to an image. | A CSS class that triggers a javascript function to copy the value of an input while doing a small animation. | CSS classes to add to a link or button to toggle body classes via javascript, such as color scheme classes. |
+
+## Installation
+### Mr.Dev.'s Framework
+Mr.Utils is already built-in on the framework, all you need to do is to make sure its active on the options:
+- Go to "Settings > Mr.Dev. _(Or you website name depending of the configuration)_".
+- On the "Configuration" tab find "CSS Utilities" and select the main checkbox "Utils", along with all the breakpoints that you plan to use. Right below you can find "JS Utilities", choose to include on all pages on the dropdown.
+ 
+ 
+
+### Manual installation
+
+Add the below lines of code into the `<head>` section of your website:
+
+`<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils.css'/>`
+
+`<script src='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/js/utils.js'></script>`
+
+If you want to avoid external requests, download this repository into your website and change the above _href_ accordingly.
+
+If you want to use CSS utility classes with breakpoints, follow the simple steps given [here](https://github.com/marcosrego-web/mr-utils/wiki/Breakpoints#manual-usage)
