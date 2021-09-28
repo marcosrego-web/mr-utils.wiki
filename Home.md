@@ -45,3 +45,5 @@ Add the below lines of code into the `<head>` section of your website:
 If you want to avoid external requests, download this repository into your website and change the above _href_ accordingly.
 
 If you want to use CSS utility classes with breakpoints, follow the simple steps given [here](https://github.com/marcosrego-web/mr-utils/wiki/Breakpoints#manual-usage)
+
+To manually add the above lines of code into the `<head>` section of a Wordpress website, you'll need to use `wp_enqueue_style` and `wp_enqueue_script`, unless you are using a specific framework/plugin that gives you another method.
