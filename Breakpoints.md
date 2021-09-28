@@ -37,14 +37,33 @@ The six breakpoint files have the following default names. The media queries are
 The easiest manual way to add media queries is the recommended option **if you have a tool to unify all the CSS files *(cloudflare/cache plugins)***.
 Simply choose which of the below lines you want to add to the `<head>` section and start using the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes):
 
-`<link rel='stylesheet' href='mr-utils/css/utils_landscape.css' media='(orientation: landscape)' />`  
-`<link rel='stylesheet' href='mr-utils/css/utils_portrait.css' media='(orientation: portrait)' />`  
-`<link rel='stylesheet' href='mr-utils/css/utils_desktop.css' media='(min-width: 1200px)' />`  
-`<link rel='stylesheet' href='mr-utils/css/utils_laptop.css' media='(min-width: 960px) and (max-width: 1199px)' />`  
-`<link rel='stylesheet' href='mr-utils/css/utils_tablet.css' media='(min-width: 768px) and (max-width: 959px)' />`  
-`<link rel='stylesheet' href='mr-utils/css/utils_phone.css' media='(max-width: 767px)' />` 
+##### **Landscape:**
 
-Using the above without a CSS unifier increases the amount of HTTP requests. Other options to add the media queries without affecting performance are:
+`<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_landscape.css' media='(orientation: landscape)' />`  
+
+##### **Portrait:**
+
+`<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_portrait.css' media='(orientation: portrait)' />`  
+
+##### **Desktop:**
+
+`<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_desktop.css' media='(min-width: 1200px)' />`  
+
+##### **Laptop:**
+
+`<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_laptop.css' media='(min-width: 960px) and (max-width: 1199px)' />`  
+
+##### **Tablet:**
+
+`<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_tablet.css' media='(min-width: 768px) and (max-width: 959px)' />`  
+
+##### **Phone:**
+
+`<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/css/utils_phone.css' media='(max-width: 767px)' />` 
+
+_(If you want to avoid external requests, download this repository into your website and change the above _href_ accordingly.)_
+
+Using multiple of the above without a CSS unifier increases the amount of HTTP requests. Other options to add the media queries without affecting performance are:
 * If you are using a CSS preprocessor, include the breakpoint files on your compilation wrapped by media queries.
 * If you are not using a CSS preprocessor, the only option left is to copy the content of the breakpoint files into your own CSS and wrap that with the intended media query.
 
