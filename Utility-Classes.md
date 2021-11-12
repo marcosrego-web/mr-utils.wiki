@@ -90,6 +90,10 @@ Here is a list and short description of the actions that you can include on each
 |**center / marginauto**| Positions an element horizontally on the center. |
 |**bottom**| Set of properties to position an element on the bottom. |
 |**baseline**| Set of properties to position an element on the baseline. |
+|**offsettop** (coming soon)| Offsets the element to the top relative to it's height. |
+|**offsetright** (coming soon)| Offsets the element to the right relative to it's width. |
+|**offsetbottom** (coming soon)| Offsets the element to the bottom relative to it's height. |
+|**offsetleft** (coming soon)| Offsets the element to the left relative to it's width. |
 
 #### **Text**
 | action | description |
