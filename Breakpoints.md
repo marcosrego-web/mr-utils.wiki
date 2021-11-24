@@ -1,7 +1,7 @@
 ## Overview
-Mr.Utils brings six optional CSS files allowing you to use the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes) at different breakpoints. Using extra files makes it possible to choose when and how to use those files **without needing a CSS preprocessor** and it also makes it easier to **create new custom breakpoints**.
+Mr.Utils brings seven optional CSS files allowing you to use the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes) at different breakpoints or hover state. Using extra files makes it possible to choose when and how to use those files **without needing a CSS preprocessor** and it also makes it easier to **create new custom breakpoints**.
 
-The six breakpoint files have the following default names. The media queries are also a suggestion, check the "[How to use](https://github.com/marcosrego-web/mr-utils/wiki/Breakpoints#how-to-use)" section below to know more.
+The six breakpoint files and one hover state file have the following default names. The media queries are also a suggestion, check the "[How to use](https://github.com/marcosrego-web/mr-utils/wiki/Breakpoints#how-to-use)" section below to know more.
 
 | default file name | suggested media query |
 |:-----------------------:| :--------------------:|
@@ -11,6 +11,7 @@ The six breakpoint files have the following default names. The media queries are
 | **utils_desktop.css**   | (min-width: 1200px) |
 | **utils_landscape.css** | (orientation: landscape) |
 | **utils_portrait.css**  | (orientation: portrait) |
+| **utils_hover.css**  | (hover: hover) |
   
   
 ## How to use
@@ -36,6 +37,10 @@ The six breakpoint files have the following default names. The media queries are
 
 The easiest manual way to add media queries is the recommended option **if you have a tool to unify all the CSS files *(cloudflare/cache plugins)***.
 Simply choose which of the below lines you want to add to the `<head>` section and start using the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes):
+
+##### **Hover**
+
+`<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_hover.css' media='(hover: hover)' />`  
 
 ##### **Landscape**
 
