@@ -32,11 +32,13 @@ Mr.Utils is already built-in on the framework, all you need to do is to make sur
 - Go to "Settings > Mr.Dev. _(Or you website name depending of the configuration)_".
 - On the "Configuration" tab find "CSS Utilities" and select the main checkbox "Utils", along with all the breakpoints that you plan to use. Right below you can find "JS Utilities", choose to include on all pages on the dropdown.
  
+ 
 ### Wordpress plugin
 If you want an interface on the Wordpress' block editor to easily use Mr.Utils, without needing to code and without knowing the classes or functions, you can install Mr.Utils as a Wordpress plugin:
 - Zip this repository.
 - On Wordpress backend go to Plugins > Add new
 - On the top you'll find the button to upload the file you just zipped.
+ 
 
 ### Manual installation
 
