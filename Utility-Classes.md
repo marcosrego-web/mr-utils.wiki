@@ -41,7 +41,7 @@ Here is a list and short description of the actions that you can include on each
 | action | description |
 |:-----------------------:| :--------------------|
 | **{0/12}perline** | Add it on a parent element to apply a type of "grid system" called *perliner*. It will fit the set number of child elements on each line *(0perline means all on the same line)*. This will keep the same width between all child items except when using *size* or *[width](https://github.com/marcosrego-web/mr-utils/wiki/Variables#extra-classes-for-sizes)* classes. |
-| **size{1/13}** | Changes the width of a perliner/flex item to one of 13 values *(This action is compatible with the hover state. The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*.|
+| **size{1/13}** | Changes the width of a perliner/flex item to one of 13 values *(The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state.)*.|
 | **order{-1/12}** | Changes the visual order of the perliner/flex item. |
 | **orderfirst** | Changes the perliner/flex item to first place on the visual order |
 | **orderlast** | Changes the perliner/flex item to last place on the visual order |
@@ -60,11 +60,11 @@ Here is a list and short description of the actions that you can include on each
 #### **Spacing**
 | action | description |
 |:-----------------------:| :--------------------|
-| **margin** | Adds margin to all sides with customizable default values *(This action is compatible with the hover state. The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
-| **margintop** | Adds margin to top with customizable default values *(This action is compatible with the hover state. The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
-| **marginright** | Adds margin to right with customizable default values *(This action is compatible with the hover state. The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
-| **marginbottom** | Adds margin to bottom with customizable default values *(This action is compatible with the hover state. The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
-| **marginleft** | Adds margin to left with customizable default values are *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) )*. |
+| **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state.)*. |
+| **margintop** | Adds margin to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state.)*. |
+| **marginright** | Adds margin to right with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state. )*. |
+| **marginbottom** | Adds margin to bottom with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state.)*. |
+| **marginleft** | Adds margin to left with customizable default values are *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state.)*. |
 | **nomargin** | Forces removal of margin on all sides (This action is compatible with the hover state.). |
 | **nomargintop** | Forces removal of top margin (This action is compatible with the hover state.). |
 | **nomarginright** | Forces removal of right margin (This action is compatible with the hover state.). |
