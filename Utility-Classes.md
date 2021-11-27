@@ -130,9 +130,9 @@ Here is a list and short description of the actions that you can include on each
 
 ## How to use
 
-### Mr.Dev.'s Plugins
+### Plugins
 
-Mr.Dev.'s framework, widget and module automatically form some of the classes, depending of the selected options throughout the settings.
+Mr.Utils plugin, Mr.Dev.'s framework/widget/module automatically form some of the classes, depending of the selected options throughout the settings.
 
 ### Manual implementation
 
