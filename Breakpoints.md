@@ -31,6 +31,10 @@ The six breakpoint files and one hover state file have the following default nam
 * Find the breakpoints section at the end and increase the number of breakpoints.  
 * Save and change the new created fields to your own values. The new breakpoints will now appear as options including on the "CSS Utils".  
   
+### Wordpress plugin
+
+If you install Mr.Utils as a plugin, all default breakpoints and the hover state will load. However you can't create custom ones or change the media query values.
+
 ### Manual usage
 
 #### Adding the media queries
