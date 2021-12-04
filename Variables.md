@@ -15,6 +15,7 @@ The values you see below are the **preset ones**.
 >   --margin: **1.5rem**;  
 >   --container: **75rem**;  
 >   --transition-duration: **0.5s**;  
+>   --opacity: **0.5**;  
 >   --size-1: **8.333333333333333%**;  
 >   --size-2: **9.090909090909091%**;  
 >   --size-3: **10%**;  
