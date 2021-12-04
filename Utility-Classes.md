@@ -68,22 +68,22 @@ Not compatible with the hover state:
 Compatible with the hover state:
 | action | description |
 |:-----------------------:| :--------------------|
-| **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
+| **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
 | **margintop** | Adds margin to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
-| **marginright** | Adds margin to right with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). )*. |
-| **marginbottom** | Adds margin to bottom with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
-| **marginleft** | Adds margin to left with customizable default values are *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).*. |
+| **marginright** | Adds margin to right with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+| **marginbottom** | Adds margin to bottom with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+| **marginleft** | Adds margin to left with customizable default values are *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
 | **nomargin** | Forces removal of margin on all sides. |
 | **nomargintop** | Forces removal of top margin. |
 | **nomarginright** | Forces removal of right margin. |
 | **nomarginbottom** | Forces removal of bottom margin. |
 | **nomarginleft** | Forces removal of left margin. |
 |||
-| **padding** | Adds padding to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
-| **paddingtop** | Adds padding to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). )*. |
-| **paddingright** | Adds padding to right with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). )*. |
-| **paddingbottom** | Adds padding to bottom with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). )*. |
-| **paddingleft** | Adds padding to left with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). )*. |
+| **padding** | Adds padding to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+| **paddingtop** | Adds padding to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+| **paddingright** | Adds padding to right with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+| **paddingbottom** | Adds padding to bottom with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+| **paddingleft** | Adds padding to left with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
 | **nopadding** | Forces removal of padding on all sides. |
 | **nopaddingtop** | Forces removal of top margin. |
 | **nopaddingright** | Forces removal of right padding. |
