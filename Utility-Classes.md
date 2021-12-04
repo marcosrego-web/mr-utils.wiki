@@ -47,40 +47,48 @@ Here is a list and short description of the actions that you can include on each
 | **orderlast** | Changes the perliner/flex item to last place on the visual order |
 
 #### **Display**
-
+Compatible with the hover state:
 | action | description |
 |:-----------------------:| :--------------------|
-|**hide**| A set of properties that forces an element to be hidden. (This action is compatible with the hover state.) |
-|**show**| A set of properties to show an element that was hidden. (This action is compatible with the hover state.) |
-| **flex / block / none** | Forces the display type of the element. (This action is compatible with the hover state.) |
-| **visible / hidden** | Forces the visibility type and opacity of the element. (This action is compatible with the hover state.) |
+|**hide**| A set of properties that forces an element to be hidden. |
+|**show**| A set of properties to show an element that was hidden. |
+| **flex / block / none** | Forces the display type of the element. |
+| **visible / hidden** | Forces the visibility type and opacity of the element. |
+| **transparent** | Adds 0 of opacity without forcing it. |
+| **semiopaque** | Adds a semi opacity without forcing it *(The semi opacity value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+| **opaque** | Adds 1 of opacity without forcing it. |
+
+Not compatible with the hover state:
+| action | description |
+|:-----------------------:| :--------------------|
 | **wrap** | Allows flex items to wrap into multiple lines. |
 | **nowrap** | Forces a flex item to not wrap into multiple lines. |
 
 #### **Spacing**
+Compatible with the hover state:
 | action | description |
 |:-----------------------:| :--------------------|
-| **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state.)*. |
-| **margintop** | Adds margin to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state.)*. |
-| **marginright** | Adds margin to right with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state. )*. |
-| **marginbottom** | Adds margin to bottom with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state.)*. |
-| **marginleft** | Adds margin to left with customizable default values are *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state.)*. |
-| **nomargin** | Forces removal of margin on all sides (This action is compatible with the hover state.). |
-| **nomargintop** | Forces removal of top margin (This action is compatible with the hover state.). |
-| **nomarginright** | Forces removal of right margin (This action is compatible with the hover state.). |
-| **nomarginbottom** | Forces removal of bottom margin (This action is compatible with the hover state.). |
-| **nomarginleft** | Forces removal of left margin (This action is compatible with the hover state.). |
+| **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
+| **margintop** | Adds margin to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
+| **marginright** | Adds margin to right with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). )*. |
+| **marginbottom** | Adds margin to bottom with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
+| **marginleft** | Adds margin to left with customizable default values are *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).*. |
+| **nomargin** | Forces removal of margin on all sides. |
+| **nomargintop** | Forces removal of top margin. |
+| **nomarginright** | Forces removal of right margin. |
+| **nomarginbottom** | Forces removal of bottom margin. |
+| **nomarginleft** | Forces removal of left margin. |
 |||
-| **padding** | Adds padding to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state.)*. |
-| **paddingtop** | Adds padding to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state. )*. |
-| **paddingright** | Adds padding to right with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state. )*. |
-| **paddingbottom** | Adds padding to bottom with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state. )*. |
-| **paddingleft** | Adds padding to left with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). This action is compatible with the hover state. )*. |
-| **nopadding** | Forces removal of padding on all sides (This action is compatible with the hover state.). |
-| **nopaddingtop** | Forces removal of top margin (This action is compatible with the hover state.). |
-| **nopaddingright** | Forces removal of right padding (This action is compatible with the hover state.). |
-| **nopaddingbottom** | Forces removal of bottom padding (This action is compatible with the hover state.). |
-| **nopaddingleft** | Forces removal of left padding (This action is compatible with the hover state.). |
+| **padding** | Adds padding to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
+| **paddingtop** | Adds padding to top with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). )*. |
+| **paddingright** | Adds padding to right with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). )*. |
+| **paddingbottom** | Adds padding to bottom with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). )*. |
+| **paddingleft** | Adds padding to left with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables). )*. |
+| **nopadding** | Forces removal of padding on all sides. |
+| **nopaddingtop** | Forces removal of top margin. |
+| **nopaddingright** | Forces removal of right padding. |
+| **nopaddingbottom** | Forces removal of bottom padding. |
+| **nopaddingleft** | Forces removal of left padding. |
 
 #### **Placement**
 | action | description |
