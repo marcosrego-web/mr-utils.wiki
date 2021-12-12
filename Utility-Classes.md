@@ -126,6 +126,28 @@ Compatible with the hover state:
 | **swipecontent** | Same as above but applied on the child elements. |
 |**scroll**| Allows overflow of an element (It includes support with iOS smooth scrolling. This action is compatible with the hover state.). |
 
+#### **Animations *(compatible with the hover state but not with breakpoints)***
+The speed of all the animations depends of the value defined on the [transition-duration variable](https://github.com/marcosrego-web/mr-utils/wiki/Variables).
+
+| action | description |
+|:-----------------------:| :--------------------|
+| **fadein / fadeout** | Fades the element in or out. |
+| **fade** | Fades the element in when adding the 'mr-active' class and fades out when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using dynamic utility classes, functions or custom javascript.* |
+| **slideintop / slideinright / slideinbottom / slideinleft** | Slides the child elements in from a specific position. |
+| **slideouttop / slideoutright / slideoutbottom / slideoutleft** | Slides the child elements out from a specific position. |
+| **slide / slidetop / slideright / slidebottom / slideleft** | Slides the child elements in from a specific position when adding the 'mr-active' class and slides out when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using dynamic utility classes, functions or custom javascript.* |
+| **scalein / scaleinright / scaleinleft** | Scales the element in from a specific position. |
+| **scaleout / scaleoutright / scaleoutleft** | Scales the element out from a specific position. |
+| **scale / scaleright / scaleleft** | Scales the element in from a specific position when adding the 'mr-active' class and scales out when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using dynamic utility classes, functions or custom javascript.* |
+| **zoomin / zoominright / zoominleft** | Zooms the element in from a specific position. |
+| **zoomout / zoomoutright / zoomoutleft** | Zooms the element out from a specific position. |
+| **zoom / zoomright / zoomleft** | Zooms the element in from a specific position when adding the 'mr-active' class and zooms out when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using dynamic utility classes, functions or custom javascript.* |
+
+#### **Dynamic *(without breakpoints compatibility)***
+| action | description |
+|:-----------------------:| :--------------------|
+| **activeinview** | Adds the class 'mr-active' when the element is in the viewport. |
+
 #### **Other actions *(without breakpoints compatibility)***
 | action | description |
 |:-----------------------:| :--------------------|
