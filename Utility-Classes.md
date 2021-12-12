@@ -1,6 +1,6 @@
 ## Overview
 
-(...) All classes were made to be easy to understand and therefore easier to explain. They are structured in a concise way with clear names for the breakpoints.
+(...) All classes were made to be easy to understand and therefore easier to explain. They are [structured in a concise way](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes#structure) with clear names for the breakpoints.
 
 You'll find classes to show/hide elements, to align and position them, to remove or apply margins and paddings *(with a css variable to customize their values if needed)*, to change font-size, to create flexible columns, to visually reorder the elements, to scroll or not scroll containers and more...
 
