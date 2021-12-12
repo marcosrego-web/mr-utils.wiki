@@ -126,7 +126,9 @@ Compatible with the hover state:
 | **swipecontent** | Same as above but applied on the child elements. |
 |**scroll**| Allows overflow of an element (It includes support with iOS smooth scrolling. This action is compatible with the hover state.). |
 
-#### **Animations *(compatible with the hover state but not with breakpoints)***
+#### **Animations **
+*(compatible with the hover state but not with breakpoints)*
+
 The speed of all the animations depends of the value defined on the [transition-duration variable](https://github.com/marcosrego-web/mr-utils/wiki/Variables).
 
 | action | description |
@@ -143,12 +145,14 @@ The speed of all the animations depends of the value defined on the [transition-
 | **zoomout / zoomoutright / zoomoutleft** | Zooms the element out from a specific position. |
 | **zoom / zoomright / zoomleft** | Zooms the element in from a specific position when adding the 'mr-active' class and zooms out when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using dynamic utility classes, functions or custom javascript.* |
 
-#### **Dynamic *(without breakpoints compatibility)***
+#### **Dynamic**
+*(without breakpoints compatibility)*
 | action | description |
 |:-----------------------:| :--------------------|
 | **activeinview** | Adds the class 'mr-active' when the element is in the viewport. |
 
-#### **Other actions *(without breakpoints compatibility)***
+#### **Other actions**
+*(without breakpoints compatibility)*
 | action | description |
 |:-----------------------:| :--------------------|
 | **container** | A set of properties to create a container, with customizable [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) to change the default values for max-width and paddings. |
