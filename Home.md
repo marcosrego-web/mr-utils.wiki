@@ -26,7 +26,8 @@ This wiki is a work in progress...
 ### Mr.Dev.'s Framework
 Mr.Utils is already built-in on the framework, all you need to do is to make sure its active on the options:
 - Go to "Settings > Mr.Dev. _(Or you website name depending of the configuration)_".
-- On the "Configuration" tab find "CSS Utilities" and select the main checkbox "Utils", along with all the breakpoints that you plan to use. Right below you can find "JS Utilities", choose to include on all pages on the dropdown.
+- Find the tab "Utilities" *(If you don't see it, you might need to enable it first on the "Configuration" tab)*
+- Select the options you want to use and save.
  
  
 ### Wordpress plugin
