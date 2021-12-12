@@ -15,6 +15,7 @@ This wiki is a work in progress...
 | [Animations](https://github.com/marcosrego-web/mr-utils/wiki/Animations) | [Functions](https://github.com/marcosrego-web/mr-utils/wiki/Functions) |  
 | ------------- | ------------- |
 | CSS animations for **fade, slide, scale and zoom**.  | Vanilla Javascript functions to do the most common dynamic tasks such as **getting a cookie, check if an element is in view, make the page scroll to an element**, **parallax effect**, **switch color scheme body classes**, **copy to clipboard** and more. |
+| [Know more...](https://github.com/marcosrego-web/mr-utils/wiki/Animations) | [Know more...](https://github.com/marcosrego-web/mr-utils/wiki/Functions) |
 
 ### Other
 
