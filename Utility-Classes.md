@@ -126,7 +126,7 @@ Compatible with the hover state:
 | **swipecontent** | Same as above but applied on the child elements. |
 |**scroll**| Allows overflow of an element (It includes support with iOS smooth scrolling. This action is compatible with the hover state.). |
 
-#### **Animations **
+#### **Animations**
 *(compatible with the hover state but not with breakpoints)*
 
 The speed of all the animations depends of the value defined on the [transition-duration variable](https://github.com/marcosrego-web/mr-utils/wiki/Variables).
