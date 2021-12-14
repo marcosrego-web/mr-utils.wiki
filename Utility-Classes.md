@@ -141,6 +141,21 @@ The speed of all the animations depends of the value defined on the [transition-
 |:-----------------------:| :--------------------|
 | **activeinview** | Adds the class 'mr-active' when the element is in the viewport. |
 
+#### **Pagination**
+*(without breakpoints compatibility)*
+| action | description |
+|:-----------------------:| :--------------------|
+| **{n}perpage** | Add it to a class of a parent element to transform into a slider and consider each direct-child as a page's item. Replace 'n' with the number of items you want to see on each page. |
+| **paginationtop / paginationbottom** | Sets the position of the pagination when using the class above. |
+| **arrowpagination / selectpagination / radiopagination** | Sets the type(s) of pagination navigation to use with the classes above. |
+
+#### **Components**
+*(without breakpoints compatibility)*
+| action | description |
+|:-----------------------:| :--------------------|
+| **tabs** | Add it to a class of a parent element to transform into a tabs component and consider each direct-child as a tab's item. The first text found inside the item will be the tab label. |
+| **navtop / navbottom** | Sets the position of the component's navigation when using the class above. |
+
 #### **Misc.**
 | action | description |
 |:-----------------------:| :--------------------|
