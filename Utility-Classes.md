@@ -115,17 +115,6 @@ Compatible with the hover state:
 |**mediumfontsize**| Changes the font-size of an element to the value defined by the variable --font-size-5 (This action is compatible with the hover state.). |
 |**largefontsize**| Changes the font-size of an element to the value defined by the variable --font-size-7 (This action is compatible with the hover state.). |
 
-#### **Misc.**
-| action | description |
-|:-----------------------:| :--------------------|
-| **noscroll** | Forces overflow of an element to be hidden (This action is compatible with the hover state.). |
-| **hidescroll** | Hide the scroll bar without removing the ability to scroll (This action is compatible with the hover state.). |
-| **horizontalscroll** | A set of properties that allows horizontal scrolling. |
-| **horizontalscrollcontent** | Same as above but applied on the child elements. |
-| **swipe** | Combines the properties of *horizontalscroll*, *hidescroll* and *drag*. *(Include utils.js to allow swipe on non-touch devices)* |
-| **swipecontent** | Same as above but applied on the child elements. |
-|**scroll**| Allows overflow of an element (It includes support with iOS smooth scrolling. This action is compatible with the hover state.). |
-
 #### **Animations**
 *(compatible with the hover state but not with breakpoints)*
 
@@ -151,6 +140,17 @@ The speed of all the animations depends of the value defined on the [transition-
 | action | description |
 |:-----------------------:| :--------------------|
 | **activeinview** | Adds the class 'mr-active' when the element is in the viewport. |
+
+#### **Misc.**
+| action | description |
+|:-----------------------:| :--------------------|
+| **noscroll** | Forces overflow of an element to be hidden (This action is compatible with the hover state.). |
+| **hidescroll** | Hide the scroll bar without removing the ability to scroll (This action is compatible with the hover state.). |
+| **horizontalscroll** | A set of properties that allows horizontal scrolling. |
+| **horizontalscrollcontent** | Same as above but applied on the child elements. |
+| **swipe** | Combines the properties of *horizontalscroll*, *hidescroll* and *drag*. *(Include utils.js to allow swipe on non-touch devices)* |
+| **swipecontent** | Same as above but applied on the child elements. |
+|**scroll**| Allows overflow of an element (It includes support with iOS smooth scrolling. This action is compatible with the hover state.). |
 
 #### **Other actions**
 *(without breakpoints compatibility)*
