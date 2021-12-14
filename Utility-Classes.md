@@ -144,6 +144,7 @@ The speed of all the animations depends of the value defined on the [transition-
 | **zoomin / zoominright / zoominleft** | Zooms the element in from a specific position. |
 | **zoomout / zoomoutright / zoomoutleft** | Zooms the element out from a specific position. |
 | **zoom / zoomright / zoomleft** | Zooms the element in from a specific position when adding the 'mr-active' class and zooms out when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using dynamic utility classes, functions or custom javascript.* |
+| **transition / ease / easein / easeout / easeinout / linear** | Changes the transition-timing-function. *This can be useful when using a semi-opaque opacity on hover state.* |
 
 #### **Dynamic**
 *(without breakpoints compatibility)*
