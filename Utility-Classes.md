@@ -45,6 +45,8 @@ Here is a list and short description of the actions that you can include on each
 | **order{-1/12}** | Changes the visual order of the perliner/flex item. |
 | **orderfirst** | Changes the perliner/flex item to first place on the visual order |
 | **orderlast** | Changes the perliner/flex item to last place on the visual order |
+| **wrap** | Forces a perliner/flex item to wrap into multiple lines. |
+| **nowrap** | Forces a perliner/flex item to not wrap into multiple lines. |
 
 #### **Display**
 Compatible with the hover state:
@@ -57,12 +59,6 @@ Compatible with the hover state:
 | **transparent** | Adds 0 of opacity without forcing it. |
 | **semiopaque** | Adds a semi opacity without forcing it *(The semi opacity value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
 | **opaque** | Adds 1 of opacity without forcing it. |
-
-Not compatible with the hover state:
-| action | description |
-|:-----------------------:| :--------------------|
-| **wrap** | Allows flex items to wrap into multiple lines. |
-| **nowrap** | Forces a flex item to not wrap into multiple lines. |
 
 #### **Spacing**
 Compatible with the hover state:
