@@ -149,9 +149,9 @@ The speed of all the animations depends of the value defined on the [transition-
 *(without breakpoints compatibility)*
 | action | description |
 |:-----------------------:| :--------------------|
-| **tabs** | Add to a parent element to transform it into a Tabs component. Each direct-child will be considered as a tab's item. If no tabsnav is before or after the element, it will be auto generated at the top *(or at the bottom when using navbottom class)* and the tabs' label will be the first text found inside the item. |
-| **tabsnav** | Add to a parent element to transform it into a Tabs Navigation component. Each direct-child will be considered as a tab. If the tabs class is not inserted before or after the element, the class will be automatically added to the next element *(or previous when using navbottom class)*. |
-| **navtop / navbottom** | Sets the position of the component's navigation when using the class above. |
+| **tabs** | Add to a parent element to transform it into a Tabs component. Each direct-child will be considered as a tab's item. If no *tabsnav* is before or after the element, it will be auto generated at the top *(or at the bottom when using navbottom class)* and the tab's label will be the first text found inside the item. |
+| **tabsnav** | Add to a parent element to transform it into a Tabs Navigation component. Each direct-child will be considered as a tab. If the *tabs* class is not present on the previous or next element, the class will be automatically added to the next element *(or previous when using navbottom class)*. |
+| **navtop / navbottom** | Sets the position of the component's navigation when using the classes above. |
 
 #### **Misc.**
 | action | description |
