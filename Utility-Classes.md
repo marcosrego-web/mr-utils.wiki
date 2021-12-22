@@ -141,7 +141,8 @@ The speed of all the animations depends of the value defined on the [transition-
 *(without breakpoints compatibility)*
 | action | description |
 |:-----------------------:| :--------------------|
-| **{n}perpage** | Add to a parent element to consider each direct child as a page's item. Replace {n} with the number of items you want to see on each page/slide. Combine with animation classes to choose the transition between pages. |
+| **{n}perpage** | Add to a parent element to consider each direct child as a page's item. Replace {n} with the number of items you want to see on each page/slide. Combine with animation classes to choose the transition between pages. If no *pagination* is before or after the element, it will be auto generated at the bottom *(or at the top when using paginationtop class)*  |
+| **pagination**| Optionally add this class into a parent element that is after the *perpage* element *(or before when using paginationtop class)*. This will indicate that the parent element contains the pagination navigation *(arrows, dropdown select and/or radio buttons)*. |
 | **paginationtop / paginationbottom** | Sets the position of the pagination when using the class above. |
 | **arrowpagination / selectpagination / radiopagination** | Sets the type(s) of pagination navigation to use with the classes above. |
 
