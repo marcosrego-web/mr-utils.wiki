@@ -2,10 +2,6 @@
 
 CSS animations such as fade, slide, scale and zoom that you can use inside your own stylesheets.
 
-If you are looking to use the animations from HTML, check the [animations section of the utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes#animations) instead.
-
-This page focus exclusively on using the animations from CSS stylesheets.
-
 ## **Animations**
 
 | name | description |
@@ -27,13 +23,17 @@ This page focus exclusively on using the animations from CSS stylesheets.
 
 ## **How to use**
 
+### **With utility classes**
+
+If you are looking to use the animations from HTML, check the [animations section of the utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes#animations) instead.
+
 ### **On CSS stylesheets**
 
 You construct the following on a CSS Stylesheet:
 
 **animation:** animation-name animation-duration animation-delay animation-fill-mode; 
 
-**Example**
+**Example:**
 > .yourElementClass {  
 >    animation: mrFadeIn var(--transition-duration, 0.5s) 0s forwards;  
 > }  
