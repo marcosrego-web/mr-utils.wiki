@@ -27,7 +27,7 @@ CSS animations such as fade, slide, scale and zoom that you can use inside your 
 
 If you are looking to use the animations from HTML, check the [animations section of the utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes#animations) instead.
 
-### **On CSS stylesheets**
+### **With CSS**
 
 You construct the following on a CSS Stylesheet:
 
