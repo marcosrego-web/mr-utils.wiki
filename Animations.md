@@ -1,6 +1,6 @@
 ## Overview
 
-CSS animations such as fade, slide, scale and zoom that you can use inside your own stylesheets.
+CSS animations such as fade, slide, scale and zoom that you can use with HTML or CSS.
 
 ## **How to use**
 
