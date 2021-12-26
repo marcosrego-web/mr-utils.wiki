@@ -14,7 +14,7 @@ You construct the following on a CSS Stylesheet:
 
 **animation:** animation-name animation-duration animation-delay animation-fill-mode; 
 
-Replacing 'animation-name' with [one of the animations indicated below](https://github.com/marcosrego-web/mr-utils/wiki/Animations/_edit#animations]).
+Replacing 'animation-name' with [one of the animations indicated below](https://github.com/marcosrego-web/mr-utils/wiki/Animations#animations).
 
 **Example:**
 > .yourElementClass {  
