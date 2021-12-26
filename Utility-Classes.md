@@ -119,18 +119,18 @@ The speed of all the animations depends of the value defined on the [transition-
 | action | description |
 |:-----------------------:| :--------------------|
 | **fadein / fadeout** | Fades the element in or out. |
-| **fade** | Fades the element in when adding the 'mr-active' class and fades out when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using dynamic utility classes, functions or custom javascript.* |
+| **fade** | Fades the element in when adding the 'mr-active' class and fades out when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using [dynamic utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes#dynamic), functions or custom javascript.* |
 | **slideintop / slideinright / slideinbottom / slideinleft** | Slides the child elements in from a specific position. |
 | **slideouttop / slideoutright / slideoutbottom / slideoutleft** | Slides the child elements out to a specific position. |
-| **slidetop / slideright / slidebottom / slideleft** | Slides the child elements in from a specific position when adding the 'mr-active' class and slides out back to the same position when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using dynamic utility classes, functions or custom javascript.* |
+| **slidetop / slideright / slidebottom / slideleft** | Slides the child elements in from a specific position when adding the 'mr-active' class and slides out back to the same position when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using [dynamic utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes#dynamic), functions or custom javascript.* |
 | **slide** | Same as the one above but the position/direction can be defined and changed dynamically by adding/removing the transition classes "mr-transitiontop, mr-transitionright, mr-transitionbottom, mr-transitionleft". |
 | **scalein / scaleinright / scaleinleft** | Scales the element in from a specific position. |
 | **scaleout / scaleoutright / scaleoutleft** | Scales the element out to a specific position. |
-| **scaleright / scaleleft** | Scales the element in from a specific position when adding the 'mr-active' class and scales out back to the same position when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using dynamic utility classes, functions or custom javascript.* |
+| **scaleright / scaleleft** | Scales the element in from a specific position when adding the 'mr-active' class and scales out back to the same position when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using [dynamic utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes#dynamic), functions or custom javascript.* |
 | **scale** | Same as the one above but the position/direction can be defined and changed dynamically by adding/removing the transition classes "mr-transitionright, mr-transitionleft". |
 | **zoomin / zoominright / zoominleft** | Zooms the element in from a specific position. |
 | **zoomout / zoomoutright / zoomoutleft** | Zooms the element out to a specific position. |
-| **zoomright / zoomleft** | Zooms the element in from a specific position when adding the 'mr-active' class and zooms out back to the same position when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using dynamic utility classes, functions or custom javascript.* |
+| **zoomright / zoomleft** | Zooms the element in from a specific position when adding the 'mr-active' class and zooms out back to the same position when removing it or by adding 'mr-inactive'. *Those classes can be added dynamically, using [dynamic utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes#dynamic), functions or custom javascript.* |
 | **zoom** | Same as the one above but the position/direction can be defined and changed dynamically by adding/removing the transition classes "mr-transitionright, mr-transitionleft". |
 | **transition / ease / easein / easeout / easeinout / linear** | Changes the transition-timing-function. *This can be useful when using a semi-opaque opacity on hover state.* |
 
