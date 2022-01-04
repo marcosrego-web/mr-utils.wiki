@@ -29,6 +29,8 @@ The values you see below are the **preset ones**.
 >   --size-11: **50%**;  
 >   --size-12: **75%**;  
 >   --size-13: **100%**;  
+>   --font-1: **"TimesNewRoman,Times New Roman,Times,Baskerville,Georgia,serif"**;  
+>   --font-2: **"Arial,Helvetica Neue,Helvetica"**;  
 >   --font-size-1: **0.625rem**;  
 >   --font-size-2: **0.75rem**;  
 >   --font-size-3: **0.875rem**;  
