@@ -101,6 +101,7 @@ Compatible with the hover state:
 |**offsetleft**| Offsets the element to the left relative to it's width. |
 
 #### **Text**
+Compatible with breakpoints:
 | action | description |
 |:-----------------------:| :--------------------|
 |**alignleft**| Sets the text alignment to the left. |
@@ -110,6 +111,11 @@ Compatible with the hover state:
 |**smallfontsize**| Changes the font-size of an element to the value defined by the variable --font-size-1 (This action is compatible with the hover state.). |
 |**mediumfontsize**| Changes the font-size of an element to the value defined by the variable --font-size-5 (This action is compatible with the hover state.). |
 |**largefontsize**| Changes the font-size of an element to the value defined by the variable --font-size-7 (This action is compatible with the hover state.). |
+
+Not compatible with breakpoints or hover state:
+| action | description |
+|:-----------------------:| :--------------------|
+|**font{1/2}**| Changes the font-family of an element to one of 2 default values *(The default values can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables)*. |
 
 #### **Animations**
 *(compatible with the hover state but not with breakpoints)*
