@@ -95,10 +95,14 @@ Compatible with the hover state:
 |**center / marginauto**| Positions an element horizontally on the center. |
 |**bottom**| Set of properties to position an element on the bottom. |
 |**baseline**| Set of properties to position an element on the baseline. |
-|**offsettop**| Offsets the element to the top relative to it's height. |
-|**offsetright**| Offsets the element to the right relative to it's width. |
-|**offsetbottom**| Offsets the element to the bottom relative to it's height. |
-|**offsetleft**| Offsets the element to the left relative to it's width. |
+|**offsettop**| Adds an offset value when positioning an element to the top *(The value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables)*. |
+|**offsetright**| Adds an offset value when positioning an element to the right *(The value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables)*. |
+|**offsetbottom**| Adds an offset value when positioning an element to the bottom *(The value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables)*. |
+|**offsetleft**| Adds an offset value when positioning an element to the left *(The value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables)*. |
+|**offsettopelement**| By default it offsets the element to the top relative to it's height *(The ammount can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables)*. |
+|**offsetrightelement**| By default it offsets the element to the right relative to it's width *(The ammount can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables)*. |
+|**offsetbottomelement**| By default it offsets the element to the bottom relative to it's height *(The ammount can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables)*. |
+|**offsetleftelement**| By default it offsets the element to the left relative to it's width *(The ammount can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables)*. |
 
 #### **Text**
 Compatible with breakpoints:
