@@ -18,6 +18,9 @@ The values you see below are the **preset ones**.
 >   --opacity: **0.5**;  
 >   --offset: **0**;  
 >   --offsetelement: **100%**;  
+>   --perline: **100%**;  
+>   --columns: **2**;  
+>   --column-width: **auto**;  
 >   --size-1: **8.333333333333333%**;  
 >   --size-2: **9.090909090909091%**;  
 >   --size-3: **10%**;  
