@@ -20,7 +20,7 @@ The values you see below are the **preset ones**.
 >   --offsetelement: **100%**;  
 >   --perline: **100%**;  
 >   --columns: **2**;  
->   --column-width: **320px**;  
+>   --column-width: **auto**;  
 >   --size-1: **8.333333333333333%**;  
 >   --size-2: **9.090909090909091%**;  
 >   --size-3: **10%**;  
