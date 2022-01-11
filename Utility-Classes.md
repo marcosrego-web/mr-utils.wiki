@@ -165,7 +165,10 @@ The speed of all the animations depends of the value defined on the [transition-
 |:-----------------------:| :--------------------|
 | **tabs** | Add to a parent element to transform it into a Tabs component. Each direct-child will be considered as a tab's item. If no *tabsnav* is before or after the element, it will be auto generated at the top *(or at the bottom when using navbottom class)* and the tab's label will be the first text found inside the item. |
 | **tabsnav** | Add to a parent element to transform it into a Tabs Navigation component. Each direct-child will be considered as a tab. If the *tabs* class is not present on the previous or next element, the class will be automatically added to the next element *(or previous when using navbottom class)*. |
-| **navtop / navbottom** | Sets the position of the component's navigation when using the classes above. |
+| **swipe** | Adds the classes *hidescroll* + *drag* and adds the properties from the class *horizontalscroll* *(If that class is not in use)*. |
+| **swipecontent** | Same as above but applied on the child elements. |
+| **scrollnav / verticalscrollnav / horizontalscrollnav** | Adds an arrow navigation that can be used with a scrollable element. |
+| **navtop / navbottom** | Sets the position of the component's navigation when using the *nav* classes above. |
 
 #### **Misc.**
 | action | description |
@@ -174,8 +177,6 @@ The speed of all the animations depends of the value defined on the [transition-
 | **hidescroll** | Hide the scroll bar without removing the ability to scroll (This action is compatible with the hover state.). |
 | **horizontalscroll** | A set of properties that allows horizontal scrolling. |
 | **horizontalscrollcontent** | Same as above but applied on the child elements. |
-| **swipe** | Combines the properties of *horizontalscroll*, *hidescroll* and *drag*. *(Include utils.js to allow swipe on non-touch devices)* |
-| **swipecontent** | Same as above but applied on the child elements. |
 |**scroll**| Allows overflow of an element (It includes support with iOS smooth scrolling. This action is compatible with the hover state.). |
 
 #### **Other actions**
