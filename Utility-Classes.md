@@ -60,6 +60,13 @@ Compatible with the hover state:
 | **semiopaque** | Adds a semi opacity without forcing it *(The semi opacity value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
 | **opaque** | Adds 1 of opacity without forcing it. |
 
+#### **Appearance**
+Not compatible with breakpoints and hover state:
+| action | description |
+|:-----------------------:| :--------------------|
+|**backgroundcolor**| Change the background color to a customizable default value *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
+|**textcolor**| Change the text color to a customizable default value *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
+
 #### **Spacing**
 Compatible with the hover state:
 | action | description |
