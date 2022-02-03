@@ -44,6 +44,8 @@ The values you see below are the **preset ones**.
 >   --font-size-6: **1.125rem**;  
 >   --font-size-7: **2rem**;  
 >   --line-height: **1.25**;  
+>   --background-color: **#FFF**;  
+>   --text-color: **#000**;  
 >   --offcanvas-background-color: **#FFF**;  
 >   --offcanvas-text-color: **#000**;  
 >   --offcanvas-toggle-color: **#000**;  
