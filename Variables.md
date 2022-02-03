@@ -43,6 +43,7 @@ The values you see below are the **preset ones**.
 >   --font-size-5: **1.17rem**;  
 >   --font-size-6: **1.125rem**;  
 >   --font-size-7: **2rem**;  
+>   --line-height: **1.25**;  
 >   --offcanvas-background-color: **#FFF**;  
 >   --offcanvas-text-color: **#000**;  
 >   --offcanvas-toggle-color: **#000**;  
