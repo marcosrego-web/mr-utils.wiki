@@ -5,3 +5,31 @@ Vanilla Javascript functions that you can call from your own scripts, to do the 
 If you are looking to use some of the functions from HTML, check the [dynamic section](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes#dynamic) of the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes) instead.
 
 This page will focus on using functions from JS scripts...
+
+## **How to use**
+
+### **With utility classes**
+
+If you are looking to use functions from HTML, check the respective [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes) instead.
+
+### **With Javascript**
+
+Use your favorite method to run [the functions below](https://github.com/marcosrego-web/mr-utils/wiki/Functions#functions).
+
+## **Functions**
+
+### **Dynamic**
+
+| name | description |
+|:-----------------------:| :--------------------|
+| **mrGetCookie**('cookieName') | Get value from cookieName. |
+| **mrIsInView**(element,offsetTop,offsetBottom) | Returns true if element is in view. Offsets are optional, their default is 0. |
+| **mrActiveInView**() | *This function will soon have extra options, it will be documented once it has.* |
+| **mrScrollTo**(windowPosition,scrollSpeed) | Scroll to windowPosition (numeric value) in a specific speed (The default speed is 750ms) |
+| **mrParallax**(element) | Add parallax to an element with background-image. |
+| **mrCopy**(element) | Run this function to copy the value of a text input element into the clipboard. |
+| **mrThemeColors**() | Removes the classes "mr-darkcolors" and "mr-lightcolors" from "body". Also removes the "mrColors" cookie. |
+| **mrDarkColors**() | Adds the class "mr-darkcolors" to "body". Also adds the value to the "mrColors" cookie (1 year). |
+| **mrLightColors**() | Adds the class "mr-lightcolors" to "body". Also adds the value to the "mrColors" cookie (1 year). |
+| **mrToggleColors**() | Toggles between the classes "mr-darkcolors", "mr-lightcolors" and no colors class. Also toggles the values of the "mrColors" cookie. |
+|  | This list is a work in progress... |
