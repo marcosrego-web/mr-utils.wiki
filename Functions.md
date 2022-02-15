@@ -33,3 +33,14 @@ Use your favorite method to run [the functions below](https://github.com/marcosr
 | **mrLightColors**() | Adds the class "mr-lightcolors" to "body". Also adds the value to the "mrColors" cookie (1 year). |
 | **mrToggleColors**() | Toggles between the classes "mr-darkcolors", "mr-lightcolors" and no colors class. Also toggles the values of the "mrColors" cookie. |
 |  | This list is a work in progress... |
+
+### **Components**
+
+| name | description |
+|:-----------------------:| :--------------------|
+|  | This list is a work in progress... |
+
+### **Pagination**
+| name | description |
+|:-----------------------:| :--------------------|
+|  | This list is a work in progress... |
