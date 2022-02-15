@@ -26,7 +26,7 @@ Use your favorite method to run [the functions below](https://github.com/marcosr
 | **mrIsInView**(element,offsetTop,offsetBottom) | Returns true if element is in view. Offsets are optional, their default is 0. |
 | **mrActiveInView**() | *This function will soon have extra options, it will be documented once it has.* |
 | **mrScrollTo**(windowPosition,scrollSpeed) | Scroll to windowPosition (numeric value) in a specific speed (The default speed is 750ms) |
-| **mrParallax**(element) | Add parallax to an element with background-image. |
+| **mrParallax**('element') | Add parallax to an element with background-image. |
 | **mrCopy**(element) | Run this function to copy the value of a text input element into the clipboard. |
 | **mrThemeColors**() | Removes the classes "mr-darkcolors" and "mr-lightcolors" from "body". Also removes the "mrColors" cookie. |
 | **mrDarkColors**() | Adds the class "mr-darkcolors" to "body". Also adds the value to the "mrColors" cookie (1 year). |
