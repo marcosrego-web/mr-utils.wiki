@@ -19,8 +19,8 @@ Use your favorite method to run [the functions below](https://github.com/marcosr
 | name | description |
 |:-----------------------:| :--------------------|
 | **mrGetCookie**('cookieName') | Get value from cookieName. |
-| **mrIsInView**(element,offsetTop,offsetBottom) | Returns true if element is in view. Offsets are optional, their default is 0. |
-| **mrActiveInView**() | *This function will soon have extra options, it will be documented once it has.* |
+| **mrIsInView**(element,offsetTop,offsetBottom) | Returns true if element is in view. Offsets are optional, the default offsetTop is the window height and the default offsetBottom is 0. |
+| **mrActiveInView**(element,offsetTop,offsetBottom) | Uses the function *mrIsInView* to detect when the element is in view and then adds the class *mr-active*. Offsets are optional, the default offsetTop is the window height and the default offsetBottom is 0 |
 | **mrScrollTo**(windowPosition,scrollSpeed) | Scroll to windowPosition (numeric value) in a specific speed (The default speed is 750ms) |
 | **mrParallax**('element') | Add parallax to an element with background-image. |
 | **mrCopy**(element) | Run this function to copy the value of a text input element into the clipboard. |
