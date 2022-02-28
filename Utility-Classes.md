@@ -66,6 +66,11 @@ Not compatible with breakpoints and hover state:
 |:-----------------------:| :--------------------|
 |**backgroundcolor**| Change the background color to a customizable default value *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
 |**textcolor**| Change the text color to a customizable default value *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
+| **container** | A set of properties to create a container, with customizable [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) to change the default values for max-width and paddings. |
+|**unset**| Inherits all styles of the element. |
+|**nobullets**| Removes default bullets, paddings and margins from a list. |
+|**boxsize**| Sets the element and all child elements to a border-box box size. |
+|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements. |
 
 #### **Spacing**
 Compatible with the hover state:
@@ -185,17 +190,6 @@ The speed of all the animations depends of the value defined on the [transition-
 | **horizontalscroll** | A set of properties that allows horizontal scrolling. |
 | **horizontalscrollcontent** | Same as above but applied on the child elements. |
 |**scroll**| Allows overflow of an element (It includes support with iOS smooth scrolling. This action is compatible with the hover state.). |
-
-#### **Other actions**
-*(without breakpoints compatibility)*
-| action | description |
-|:-----------------------:| :--------------------|
-| **container** | A set of properties to create a container, with customizable [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) to change the default values for max-width and paddings. |
-|**unset**| Inherits all styles of the element. |
-|**nobullets**| Removes default bullets, paddings and margins from a list. |
-|**boxsize**| Sets the element and all child elements to a border-box box size. |
-|||
-|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements. |
 
 ## How to use
 
