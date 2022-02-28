@@ -71,6 +71,9 @@ Not compatible with breakpoints and hover state:
 |**nobullets**| Removes default bullets, paddings and margins from a list. |
 |**boxsize**| Sets the element and all child elements to a border-box box size. |
 |**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements. |
+|**nolines**| Set of properties that remove borders and text underlines. |
+|**nounderline**| Forces remove of text underlines. |
+|**noborders**| Removes element borders. |
 
 #### **Spacing**
 Compatible with the hover state:
