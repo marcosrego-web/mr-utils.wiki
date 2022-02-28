@@ -20,7 +20,7 @@ All classes have a small prefix to be sure to not conflict with other toolkits:
 
 ### Breakpoint / State
 
-Optionally include a breakpoint or state name on the class. Classes without it will apply to all media. Please note that you must include the specific breakpoint/state file on your project for the classes to work, [here you can find more details on how to do it](https://github.com/marcosrego-web/mr-utils/wiki/Breakpoints).
+Optionally include a breakpoint name or state name on the class. Please note that you must include the specific breakpoint/state file on your project for the classes to work, [here you can find more details on how to do it](https://github.com/marcosrego-web/mr-utils/wiki/Breakpoints). Classes without it will apply to all media. 
 
 | default breakpoint name | suggested media query |
 |:-----------------------:|:--------------------:|
