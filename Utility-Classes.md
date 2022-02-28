@@ -61,7 +61,7 @@ Compatible with the hover state:
 | **opaque** | Adds 1 of opacity without forcing it. |
 
 #### **Appearance**
-Not compatible with breakpoints and hover state:
+Not compatible with breakpoints or states:
 | action | description |
 |:-----------------------:| :--------------------|
 |**backgroundcolor**| Change the background color to a customizable default value *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
