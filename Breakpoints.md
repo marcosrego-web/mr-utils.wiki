@@ -68,7 +68,7 @@ Simply choose which of the below lines you want to add to the `<head>` section a
 
 ##### **Phone**
 
-`<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/css/utils_phone.css' media='(max-width: 767px)' />` 
+`<link rel='stylesheet' href='https://raw.githubusercontent.com/marcosrego-web/mr-utils/master/css/utils_phone.css' media='(max-width: 767px)' />` 
 
 _(If you want to avoid external requests, download this repository into your website and change the above _href_ accordingly.)_
 
