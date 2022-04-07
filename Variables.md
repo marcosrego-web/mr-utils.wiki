@@ -12,7 +12,8 @@ The values you see below are the **preset ones**.
 
 > :root {  
 >   --padding: **0.75rem**;  
->   --margin: **1.5rem**;  
+>   --margin: **0.75rem**;  
+>   --gap: **0.75rem**;  
 >   --container: **75rem**;  
 >   --transition-duration: **0.5s**;  
 >   --opacity: **0.5**;  
