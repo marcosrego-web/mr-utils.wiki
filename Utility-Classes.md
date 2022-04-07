@@ -100,6 +100,12 @@ Compatible with the hover state:
 | **nopaddingright** | Forces removal of right padding. |
 | **nopaddingbottom** | Forces removal of bottom padding. |
 | **nopaddingleft** | Forces removal of left padding. |
+| **gap** | Adds row and column gap to direct child elements with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+| **nogap** | Forces removal of row and column gaps to direct child elements. |
+| **rowgap** | Adds row gap to direct child elements with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+| **norowgap** | Forces removal of row gap to direct child elements. |
+| **columngap** | Adds column gap to direct child elements with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+| **nocolumngap** | Forces removal of column gap to direct child elements. |
 
 #### **Placement**
 | action | description |
