@@ -45,11 +45,11 @@ The values you see below are the **preset ones**.
 >   --font-size-6: **1.125rem**;  
 >   --font-size-7: **2rem**;  
 >   --line-height: **1.25**;  
->   --background-color: **#FFF**;  
->   --text-color: **#000**;  
->   --offcanvas-background-color: **#FFF**;  
->   --offcanvas-text-color: **#000**;  
->   --offcanvas-toggle-color: **#000**;  
+>   --background-color: **rgba(255,255,255,1)**;  
+>   --text-color: **rgba(0,0,0,1)**;  
+>   --offcanvas-background-color: **rgba(255,255,255,1)**;  
+>   --offcanvas-text-color: **rgba(0,0,0,1)**;  
+>   --offcanvas-toggle-color: **rgba(0,0,0,1)**;  
 >   --offcanvas-size: **100%**;  
 > }
 
