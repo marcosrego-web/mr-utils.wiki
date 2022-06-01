@@ -49,7 +49,6 @@ Here is a list and short description of the actions that you can include on each
 | **nowrap** | Forces a perliner/flex item to not wrap into multiple lines. |
 
 #### **Display**
-Compatible with the hover state:
 | action | description |
 |:-----------------------:| :--------------------|
 |**hide**| A set of properties that forces an element to be hidden. |
@@ -76,7 +75,6 @@ Not compatible with breakpoints or states:
 |**noborders**| Removes element borders. |
 
 #### **Spacing**
-Compatible with the hover state:
 | action | description |
 |:-----------------------:| :--------------------|
 | **margin** | Adds margin to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
