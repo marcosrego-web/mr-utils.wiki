@@ -33,7 +33,7 @@ The six breakpoint files and one hover state file have the following default nam
   
 ### Wordpress plugin
 
-If you install Mr.Utils as a plugin, all default breakpoints and the hover state will load. However you can't create custom ones or change the media query values.
+If you install Mr.Utils as a plugin, without Mr.Dev.'s Framework, all default breakpoints and the hover state will load. However you can't create custom ones or change the media query values.
 
 ### Manual usage
 
