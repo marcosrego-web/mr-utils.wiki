@@ -60,16 +60,16 @@ Here is a list and short description of the actions that you can include on each
 | **opaque** | Adds 1 of opacity without forcing it. |
 
 #### **Appearance**
-Not compatible with breakpoints or states:
+Not compatible with breakpoints:
 | action | description |
 |:-----------------------:| :--------------------|
 |**backgroundcolor**| Change the background color to a customizable default value *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
 |**textcolor**| Change the text color to a customizable default value *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables).)*. |
-| **container** | A set of properties to create a container, with customizable [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) to change the default values for max-width and paddings. |
-|**unset**| Inherits all styles of the element. |
+| **container** | A set of properties to create a container, with customizable [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables) to change the default values for max-width and paddings. (not compatible with states) |
+|**unset**| Inherits all styles of the element. (not compatible with states) |
 |**nobullets**| Removes default bullets, paddings and margins from a list. |
-|**boxsize**| Sets the element and all child elements to a border-box box size. |
-|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements. |
+|**boxsize**| Sets the element and all child elements to a border-box box size. (not compatible with states) |
+|**overlay**| Set of properties that positions the element fixed on the screen on top of all other elements. (not compatible with states) |
 |**nolines**| Set of properties that remove borders and text underlines. |
 |**nounderline**| Forces remove of text underlines. |
 |**noborders**| Removes element borders. |
