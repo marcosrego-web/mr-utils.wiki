@@ -168,6 +168,7 @@ The speed of all the animations depends of the value defined on the [transition-
 | action | description |
 |:-----------------------:| :--------------------|
 | **activeinview** | Adds the class 'mr-active' when the element is in the viewport. |
+| **activeonclick** | Adds the class 'mr-active' when clicking on the element. |
 
 #### **Pagination**
 *(without breakpoints compatibility)*
