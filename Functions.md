@@ -35,7 +35,7 @@ Use your favorite method to run [the functions below](https://github.com/marcosr
 | name | description |
 |:-----------------------:| :--------------------|
 | **mrSwipe**(element) | Transforms the element into a swipe component, organizing the content for horizontal scrolling. |
-| **mrSearch**(element,searchValue,minChars,similarResults) | Shows the children of the **element** that contain the **searchValue** on their content. **minChars** per keyword defaults to 4 and can only be set to more than 4. **similarResults** defaults to *true* to check for each keyword when no exact match is found but can be set as *false*, if preferred. |
+| **mrSearch**(element,searchValue,minChars,similarResults) | Hides the children of the **element** that do not contain the **searchValue** on their content. **minChars** per keyword defaults to 4 and can only be set to more than 4. **similarResults** defaults to *true* to check for each keyword when no exact match is found, but can be set to *false* if preferred. |
 | **mrScrollLeft**(element) | Scrolls the element content to the left according to the element width. |
 | **mrScrollBottom**(element) | Scrolls the element content to the top according to the element height. |
 |  | This list is a work in progress... |
