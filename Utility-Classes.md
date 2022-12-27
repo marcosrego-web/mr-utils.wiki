@@ -192,7 +192,7 @@ The speed of all the animations depends of the value defined on the [transition-
 | **minchars** | Add this class to one of the direct-childs of the Search component, to show it when the search value does not have enough characters *(By default the minimum is 4)*. |
 | **nomatch** | Add this class to one of the direct-childs of the Search component, to show it when no exact match for the search value is found but there are close matches. |
 | **scrollnav / verticalscrollnav / horizontalscrollnav** | Adds an arrow navigation that can be used with a scrollable element. |
-| **navtop / navbottom** | Sets the position of the component's navigation when using the *nav* classes above. |
+| **navtop / navbottom** | Sets the position of the component's navigation. The navigation can be tabs, searchinput or scrollnav. |
 
 #### **Misc.**
 | action | description |
