@@ -191,7 +191,7 @@ The speed of all the animations depends of the value defined on the [transition-
 | **noresults** | Add this class to one of the direct-childs of the Search component, to show it when no elements contain the search value. |
 | **minchars** | Add this class to one of the direct-childs of the Search component, to show it when the search value does not have enough characters *(By default the minimum is 4)*. |
 | **nomatch** | Add this class to one of the direct-childs of the Search component, to show it when no exact match for the search value is found but there are close matches. |
-| **datalist** | Give this class to an HTML datalist, to convert it into a Search component. The datalist will be replaced with an unordered list, allowing styling the element. List elements with the classes "noresults", "minchars" and "nomatch" will be added automatically and text can be added to them, using pseudo properties in CSS. |
+| **datalist** | Give this class to an HTML datalist, to convert it into a Search component. The datalist will then be replaced with an unordered list, allowing styling. List elements with the classes "noresults", "minchars" and "nomatch" will be added automatically, text can be added to them using pseudo properties in CSS. |
 | **scrollnav / verticalscrollnav / horizontalscrollnav** | Adds an arrow navigation that can be used with a scrollable element. |
 | **navtop / navbottom** | Sets the position of the component's navigation. The navigation can be tabs, searchinput or scrollnav. |
 
