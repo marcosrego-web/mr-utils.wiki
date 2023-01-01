@@ -39,8 +39,8 @@ If you install Mr.Utils as a plugin, without Mr.Dev.'s Framework, all default br
 
 #### Adding the media queries
 
-The easiest manual way to add media queries is the recommended option **if you have a tool to unify all the CSS files *(cloudflare/cache plugins)***.
-Simply choose which of the below lines you want to add to the `<head>` section and start using the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes):
+The easiest manual way to add media queries is not recommended **unless you have a tool to unify all the CSS files *(cloudflare/cache plugins)***.
+In that case, simply choose which of the below lines you want to add to the `<head>` section and start using the [utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes):
 
 ##### **Hover**
 
