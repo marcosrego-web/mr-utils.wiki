@@ -19,7 +19,7 @@ A front-end toolkit with a syntax friendly to everyone, that gives you utility c
 
 | Offcanvas | Parallax | Copy | Toggles |
 | --------- | -------- | -----|------------- |
-| A combination of CSS classes with a javascript event listener, to easily create a simple yet effective **offcanvas section** and a **hamburger button** to toggle it. The same used on Mr.Dev.'s Framework. | A CSS class that triggers a javascript function to add a parallax effect to an image. | A CSS class that triggers a javascript function to copy the value of an input while doing a small animation. | CSS classes to add to a link or button to toggle body classes via javascript, such as color scheme classes. |
+| A combination of CSS classes with an HTML checkbox input, to easily create a simple yet effective **offcanvas section** and a **hamburger button** to toggle it without needing Javascript. The same used on Mr.Dev.'s Framework. | A CSS class that triggers a javascript function to add a parallax effect to an image. | A CSS class that triggers a javascript function to copy the value of an input while doing a small animation. | CSS classes to add to a link or button to toggle body classes via javascript, such as color scheme classes. |
 
 ## Installation
 ### Mr.Dev.'s Framework
