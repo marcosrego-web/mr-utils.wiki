@@ -1,8 +1,6 @@
 # Mr.Utils
 A front-end toolkit with a syntax friendly to everyone, that gives you utility classes, custom breakpoints, css variables and javascript functions. It’s used on Mr.Dev.’s plugins and you can also use on your own environment.
 
-This wiki is a work in progress...
-
 ***
 
 ## Features Overview
