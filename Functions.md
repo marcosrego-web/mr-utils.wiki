@@ -21,8 +21,8 @@ If you don't have a favorite method, you can [get inspired by the examples below
 | name | description |
 |:-----------------------:| :--------------------|
 | **mrGetCookie**('cookieName') | Get value from cookieName. |
-| **mrIsInView**(element,offsetTop,offsetBottom) | Returns true if element is in view. Offsets are optional, the default offsetTop is the window height and the default offsetBottom is 0. |
-| **mrActiveInView**(element,offsetTop,offsetBottom) | Uses the function *mrIsInView* to detect when the element is in view and then adds the class *mr-active*. Offsets are optional, the default offsetTop is the window height and the default offsetBottom is 0 |
+| **mrIsInView**(element,offsetBottom,offsetTop) | Returns true if element is in view. Offsets are optional, the default is 0 in relation with the window's height. |
+| **mrActiveInView**(element,offsetBottom,offsetTop) | Uses the function *mrIsInView* to detect when the element is in view and then adds the class *mr-active*. Offsets are optional, the default is 0 in relation with the window's height. |
 | **mrScrollTo**(windowPosition,scrollSpeed) | Scroll to windowPosition (numeric value) in a specific speed (The default speed is 750ms) |
 | **mrParallax**('element') | Add parallax to an element with background-image. |
 | **mrCopy**(element) | Run this function to copy the value of a text input element into the clipboard. |
