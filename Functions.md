@@ -67,6 +67,8 @@ If you don't have a favorite method, you can [get inspired by the examples below
 
 * Add a class to anchor links when the respective H2 is in view:
 
+`window.addEventListener("scroll", function (event) {`
+
 `const pageAnchors = document.querySelectorAll('h2[id]');`
 
 `for (let id = 0; id < pageAnchors.length; id++) {`
@@ -98,3 +100,5 @@ If you don't have a favorite method, you can [get inspired by the examples below
 `}`
 
 `}`
+
+`});`
