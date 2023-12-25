@@ -24,8 +24,8 @@ If you don't have a favorite method, you can [get inspired by the examples below
 | **mrIsInView**(element,offsetTop,offsetBottom) | Returns true if element is in view. Offsets are optional, the offsetTop default is the window's height while the offsetBottom default is 0, always in relation to the element. |
 | **mrActiveInView**(element,offsetTop,offsetBottom) | Uses the function *mrIsInView* to detect when the element is in view and then adds the class *mr-active*. Offsets work the same way as they do in the function *mrIsInView*. |
 | **mrScrollTo**(windowPosition,scrollSpeed) | Scroll to windowPosition (numeric value) in a specific speed (The default speed is 750ms) |
-| **mrBefore**(element,content) | Adds content before an element (HTML allowed). |
-| **mrAfter**(element,content) | Adds content after an element (HTML allowed). |
+| **mrBefore**(element,content) | Adds content before an element. |
+| **mrAfter**(element,content) | Adds content after an element. |
 | **mrWrap**(element,before,after) | Adds content before and after an element (HTML allowed). |
 | **mrParallax**('element') | Add parallax to an element with background-image. |
 | **mrCopy**(element) | Run this function to copy the value of a text input element into the clipboard. |
