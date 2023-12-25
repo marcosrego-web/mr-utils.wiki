@@ -26,7 +26,7 @@ If you don't have a favorite method, you can [get inspired by the examples below
 | **mrScrollTo**(windowPosition,scrollSpeed) | Scroll to windowPosition (numeric value) in a specific speed (The default speed is 750ms) |
 | **mrBefore**(element,content) | Adds content before an element (HTML allowed). |
 | **mrAfter**(element,content) | Adds content after an element (HTML allowed). |
-| **mrWrap**(element,before,after) | Uses the functions mrBefore and mrAfter to add content before and after an element (HTML allowed). |
+| **mrWrap**(element,before,after) | Adds content before and after an element (HTML allowed). |
 | **mrParallax**('element') | Add parallax to an element with background-image. |
 | **mrCopy**(element) | Run this function to copy the value of a text input element into the clipboard. |
 | **mrThemeColors**() | Removes the classes "mr-darkcolors" and "mr-lightcolors" from "body". Also removes the "mrColors" cookie. |
