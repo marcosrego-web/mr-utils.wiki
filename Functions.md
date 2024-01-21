@@ -56,52 +56,35 @@ If you don't have a favorite method, you can [get inspired by the examples below
 
 * Adding a class to the body, if the main title of the page is in view:
 
-`if(mrIsInView(document.querySelector('h1'))) {`
-
-`document.querySelector('body').classList.add('title-is-in-view');`
-
-`} else {`
-
-`document.querySelector('body').classList.remove('title-is-in-view');`
-
-`}`
+> if(mrIsInView(document.querySelector('h1'))) {  
+>   document.querySelector('body').classList.add('title-is-in-view');  
+> } else {  
+>   document.querySelector('body').classList.remove('title-is-in-view');  
+> }  
 
 #### **On multiple elements**
 
 * Add a class to anchor links when the respective H2 is in view:
 
-`window.addEventListener("scroll", function (event) {`
-
-`const pageAnchors = document.querySelectorAll('h2[id]');`
-
-`for (let id = 0; id < pageAnchors.length; id++) {`
-
-`let pageAnchor = pageAnchors[id];`
-
-`let pageAnchorLinks = document.querySelectorAll('a[href="#'+pageAnchor.id+'"]');`
-
-`if(mrIsInView(pageAnchor)) {`
-
-`for (let id = 0; id < pageAnchorLinks.length; id++) {`
-
-`let pageAnchorLink = pageAnchorLinks[id];`
-
-`pageAnchorLink.classList.add('anchor-active');`
-
-`}`
-
-`} else {`
-
-`for (let id = 0; id < pageAnchorLinks.length; id++) {`
-
-`let pageAnchorLink = pageAnchorLinks[id];`
-
-`pageAnchorLink.classList.remove('anchor-active');`
-
-`}`
-
-`}`
-
-`}`
-
-`});`
+> window.addEventListener("scroll", function (event) {  
+>   
+>    const pageAnchors = document.querySelectorAll('h2[id]');  
+>    for (let id = 0; id < pageAnchors.length; id++) {  
+>       let pageAnchor = pageAnchors[id];  
+>       let pageAnchorLinks = document.querySelectorAll('a[href="#'+pageAnchor.id+'"]');  
+>       if(mrIsInView(pageAnchor)) {  
+>          for (let id = 0; id < pageAnchorLinks.length; id++) {  
+>          let pageAnchorLink = pageAnchorLinks[id];  
+>          pageAnchorLink.classList.add('anchor-active');  
+>       }  
+>   
+> } else {  
+>   
+> for (let id = 0; id < pageAnchorLinks.length; id++) {  
+> let pageAnchorLink = pageAnchorLinks[id];  
+> pageAnchorLink.classList.remove('anchor-active');  
+> }  
+> }  
+> }  
+>   
+> });  
