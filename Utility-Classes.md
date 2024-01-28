@@ -4,6 +4,8 @@
 
 You'll find classes to show/hide elements, to align and position them, to remove or apply margins and paddings *(with a css variable to customize their values if needed)*, to change font-size, to create flexible columns, to visually reorder the elements, to scroll or not scroll containers and more...
 
+And you can also add your own [custom utility classes](https://github.com/marcosrego-web/mr-utils/wiki/Utility-Classes#custom-utility-classes) to Mr.Utils.
+
 ## Structure
 
 |prefix-breakpoint-action|
@@ -223,3 +225,11 @@ Combine multiple classes to easily make powerful responsive layouts.
 | **mr-hide mr-phone-show** | Show element only on the phone breakpoint. |
 | **mr-desktop-6perline mr-laptop-4perline mr-tablet-3perline mr-phone-1perline** | Changes the number of child elements per line depending of the breakpoint. |
 | **mr-item mr-padding mr-size10 mr-phone-size11** | Overrides the size of a specific item on a "perline" class, changes it on the phone breakpoint and adds a padding to it. |
+
+## Custom utility classes
+
+You can also add your own custom utility classes, for instance "fontsize10".
+
+To do so, you can manually implement them or use Mr.Dev.'s Framework (the latter will keep Mr.Utils updated for you, without losing the custom classes).
+
+[Follow the tutorial here to know more](https://marcosrego.com/blog/custom-utility-classes-breakpoints/)
