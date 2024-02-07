@@ -75,6 +75,16 @@ Not compatible with breakpoints:
 |**nolines**| Set of properties that remove borders and text underlines. |
 |**nounderline**| Forces remove of text underlines. |
 |**noborders**| Removes element borders. |
+|**borderradius**| Adds a border-radius to all sides with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+|**borderradiustop / bordertopleftradius**| Adds a border-radius to the top-left side with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+|**borderradiusright / bordertoprightradius**| Adds a border-radius to the top-right side with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+|**borderradiusbottom / borderbottomrightradius**| Adds a border-radius to the bottom-right side with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+|**borderradiusleft / borderbottomleftradius**| Adds a border-radius to the bottom-left side with customizable default values *(The default value can be changed using [variables](https://github.com/marcosrego-web/mr-utils/wiki/Variables))*. |
+|**noborderradius**| Forces removal of border-radius on all sides. |
+|**noborderradiustop / nobordertopleftradius**| Forces removal of border-radius on the top-left side. |
+|**noborderradiusright / nobordertoprightradius**| Forces removal of border-radius on the top-right side. |
+|**noborderradiusbottom / noborderbottomrightradius**| Forces removal of border-radius on the bottom-right side. |
+|**noborderradiusleft / noborderbottomleftradius**| Forces removal of border-radius on the bottom-left side. |
 
 #### **Spacing**
 | action | description |
