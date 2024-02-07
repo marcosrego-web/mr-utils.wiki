@@ -51,6 +51,7 @@ The values you see below are the **preset ones**.
 >   --offcanvas-text-color: **rgba(0,0,0,1)**;  
 >   --offcanvas-toggle-color: **rgba(0,0,0,1)**;  
 >   --offcanvas-size: **100%**;  
+>   --border-radius: **1rem**;  
 > }
 
 ## Extra classes for sizes
