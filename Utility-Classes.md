@@ -200,6 +200,7 @@ The speed of all the animations depends of the value defined on the [transition-
 | **swipe** | Adds the classes *hidescroll* + *drag* and adds inline properties from the class *horizontalscroll* *(If that class is not in use)*. |
 | **swipecontent** | Same as above but applied on the child elements. |
 | **search** | Add to a parent element to transform it into a Search component. Each direct-child will be considered as a possible search result. A text input, with the class "searchinput", will be auto generated at the top *(or at the bottom when using navbottom class)*, for the user to type the value to be searched and reveal the proper direct-childs. |
+| **showall** | Add this dynamic class to the Search or Datalist components, to show all results when clicking on the "mr-searchinput". |
 | **noresults** | Add this class to one of the direct-childs of the Search component, to show it when no elements contain the search value. |
 | **minchars** | Add this class to one of the direct-childs of the Search component, to show it when the search value does not have enough characters *(By default the minimum is 4)*. |
 | **nomatch** | Add this class to one of the direct-childs of the Search component, to show it when no exact match for the search value is found but there are close matches. |
