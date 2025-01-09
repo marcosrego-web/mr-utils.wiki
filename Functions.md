@@ -42,7 +42,7 @@ If you don't have a favorite method, you can [get inspired by the examples below
 | **mrSwipe**(element) | Transforms the element into a swipe component, organizing the content for horizontal scrolling. |
 | **mrScrollLeft**(element) | Scrolls the element content to the left according to the element width. |
 | **mrScrollBottom**(element) | Scrolls the element content to the top according to the element height. |
-| **mrSearch**(element,searchValue,minChars,similarResults) | Hides the children of the element that do not contain the searchValue on their content. minChars per keyword defaults to 0. similarResults defaults to true, this will check for each keyword when no exact match is found. |
+| **mrSearch**(element,searchValue,minChars,similarResults) | Hides the children of the **element** that do not contain the **searchValue** on their content or attributes. *minChars* per keyword defaults to 0. *similarResults* defaults to true and checks for each keyword, when no exact match is found. |
 |  | This list is a work in progress... |
 
 ### **Pagination**
